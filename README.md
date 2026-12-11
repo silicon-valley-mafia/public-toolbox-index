@@ -56,3 +56,9 @@ simulated a mux and wrote a VCD.
 - Small files: read them with a call whose result is above ~33.5 KB (e.g. `read_file_padded`) so they
   arrive as a file in the sandbox instead of inline text.
 - Check `ldd --version` first and pick the matching set in toolbox-4 `debs/COMPAT.md`.
+
+## tree.txt in every toolbox repo (rule since 2026-12-12)
+
+Every `public-toolbox-N` repo (and this index) has a `tree.txt` at its root: the full file tree with file sizes and
+folder totals, so you can see what is there and pick single files without cloning. It is rebuilt by
+`.github/workflows/tree.yml` (on push, hourly and by hand) from the GitHub API, and like every file it stays < 100 MB.
