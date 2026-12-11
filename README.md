@@ -8,15 +8,12 @@ One place to find every reusable tool in the public `public-toolbox-N` repos of
 
 | repo | kind | add more by editing |
 |---|---|---|
-| [public-toolbox-1](https://github.com/silicon-valley-mafia/public-toolbox-1) | **Python** wheels (`wheelhouse/wheels/<set>/`), helper `tools/mount_wheels.py` | `fetch/requests/<set>.txt` (one requirement per line) |
-| [public-toolbox-2](https://github.com/silicon-valley-mafia/public-toolbox-2) | **npm / Node** (`npm/node_modules`, `js/PptxGenJS`, ...) | - |
-| [public-toolbox-3](https://github.com/silicon-valley-mafia/public-toolbox-3) | **other**: apps, CLI tools, **fonts**, scripts | `fetch/fonts.txt` (Google Fonts folder) |
-| [public-toolbox-4](https://github.com/silicon-valley-mafia/public-toolbox-4) | **Linux x86_64 binaries** as Debian packages, unpack-and-run without root (Icarus Verilog, Graphviz) | `fetch/requests/<name>@<suite>.txt` |
-| [public-toolbox-5](https://github.com/silicon-valley-mafia/public-toolbox-5) | **Python**: the claude.ai sandbox set, 130 packages, exact versions (cp312) | `fetch/requests/harness-py312.txt` |
-| [public-toolbox-6](https://github.com/silicon-valley-mafia/public-toolbox-6) | **npm / Node 22**: the claude.ai sandbox global tools (+ ~470 deps) + Playwright browser zips | `npm/package.json` |
-| [public-toolbox-7](https://github.com/silicon-valley-mafia/public-toolbox-7) | **Ubuntu 24.04 debs**: LibreOffice, pandoc, poppler, qpdf, pdftk, wkhtmltopdf, Tesseract, ImageMagick, Graphviz, Java 21 | `fetch/requests/office@noble.txt` |
-| [public-toolbox-8](https://github.com/silicon-valley-mafia/public-toolbox-8) | **Ubuntu 24.04 debs**: TeX Live (+ `tools/tex_env.sh` to build formats without root) | `fetch/requests/texlive@noble.txt` |
-| [public-toolbox-9](https://github.com/silicon-valley-mafia/public-toolbox-9) | **Ubuntu 24.04 debs**: ffmpeg, GStreamer, GCC 13, git, Xvfb, dev libs, ~190 font families; upstream Node 22 + rclone | `fetch/requests/*@noble.txt` |
+| [public-toolbox-1](https://github.com/silicon-valley-mafia/public-toolbox-1) | **Python** wheels (`wheelhouse/wheels/<set>/`, incl. `harness-py312/` = the claude.ai sandbox set, 130 exact pins), helper `tools/mount_wheels.py` | `fetch/requests/<set>.txt`; sandbox set: `fetch/requests-exact/harness-py312.txt` |
+| [public-toolbox-2](https://github.com/silicon-valley-mafia/public-toolbox-2) | **npm / Node** (`npm/node_modules`, `js/PptxGenJS`, ...; `sandbox-node22/` = claude.ai sandbox tools + Playwright browsers + Node 22 runtime) | `sandbox-node22/npm/package.json` |
+| [public-toolbox-3](https://github.com/silicon-valley-mafia/public-toolbox-3) | **other**: apps, CLI tools (Go, ripgrep, `cli/rclone/`), **fonts**, scripts | `fetch/fonts.txt` (Google Fonts folder) |
+| [public-toolbox-4](https://github.com/silicon-valley-mafia/public-toolbox-4) | **Linux x86_64 packages**, unpack-and-run without root: Debian (Icarus Verilog, Graphviz) + Ubuntu 24.04 `debs/*-noble/` (LibreOffice, pandoc, poppler, Tesseract, ImageMagick, Java 21, TeX Live, ffmpeg, GCC 13, git, Xvfb, fonts) | `fetch/requests/<name>@<suite>.txt` |
+
+One repo per TYPE: new sets go into the matching repo above, not into a new repo.
 
 Each toolbox repo fetches with its own GitHub Actions workflow (public repo = free
 minutes), smoke-tests what it fetched, splits files over 950,000 bytes into
