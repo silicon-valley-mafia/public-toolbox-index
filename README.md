@@ -27,8 +27,9 @@ minutes), smoke-tests what it fetched, splits files over 950,000 bytes into
   `tools/mount_wheels.py` (toolbox-1).
 - **Linux binaries**: `python3 tools/unpack_debs.py debs/<set> ~/opt && export PATH=~/opt/bin:$PATH`
   (toolbox-4; check `debs/COMPAT.md` for your glibc).
-- **RPM systems (Azure Linux 3.0)**: `python3 tools/unpack_rpms.py rpms/<set>-f39 ~/opt`, then the `-azl3` set, and
-  `export PATH=~/opt/bin:$PATH` (toolbox-5; results in `rpms/SMOKE-azl3.md`).
+- **RPM systems (Azure Linux 3.0)**: `python3 tools/unpack_rpms.py rpms/<set>-f39 ~/tbx/f39` and
+  `rpms/<set>-azl3 ~/tbx/azl3` (one prefix per source), then `export PATH=~/tbx/azl3/bin:~/tbx/f39/bin:$PATH`
+  (toolbox-5; results in `rpms/SMOKE-azl3.md`).
 - **1 MB fetch limit**: download `store/parts/<file>.part0001...` in order, join, unzip
   (`python -m zipfile -e joined.zip out/`), check the SHA-256 in `store/MANIFEST.csv`.
 
