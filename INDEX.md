@@ -1,6 +1,6 @@
 # Public toolbox index
 
-Generated 2026-12-11 14:23 UTC by `build_index.py` (every 6 h and on demand).
+Generated 2026-12-11 14:24 UTC by `build_index.py` (every 6 h and on demand).
 Machine-readable copy: [`index.json`](index.json). Raw links work without login (1 MB fetch limit? use the
 repo's `store/parts` + `store/MANIFEST.csv`).
 
@@ -8,9 +8,9 @@ repo's `store/parts` + `store/MANIFEST.csv`).
 
 | repo | holds | files | size | split parts |
 |---|---|---|---|---|
-| [public-toolbox-1](https://github.com/silicon-valley-mafia/public-toolbox-1) |  | 764 | 630.0 MB | 584 |
-| [public-toolbox-2](https://github.com/silicon-valley-mafia/public-toolbox-2) |  | 26,283 | 877.6 MB | 721 |
-| [public-toolbox-3](https://github.com/silicon-valley-mafia/public-toolbox-3) |  | 204 | 167.5 MB | 153 |
+| [public-toolbox-1](https://github.com/silicon-valley-mafia/public-toolbox-1) | Public toolbox 1: Python wheels (VLSI/data/doc sets, yosys-wasm, pyslang, wavedrom, cairosvg, Telethon) + mount_wheels.py | 764 | 630.0 MB | 584 |
+| [public-toolbox-2](https://github.com/silicon-valley-mafia/public-toolbox-2) | Public toolbox 2: npm / Node (full node_modules set, PptxGenJS, pptx-automizer, pptx-audit-and-fix) | 26,283 | 877.6 MB | 721 |
+| [public-toolbox-3](https://github.com/silicon-valley-mafia/public-toolbox-3) | Public toolbox 3: other - fonts (Noto, JetBrains Mono, STIX Two, Lato), 7-Zip, Go, ripgrep, split-file scripts | 204 | 167.5 MB | 153 |
 | [public-toolbox-4](https://github.com/silicon-valley-mafia/public-toolbox-4) | Public toolbox 4: Linux x86_64 EDA/CLI binaries as unpack-and-run Debian packages (Icarus Verilog, Graphviz) - no root needed | 186 | 99.5 MB | 52 |
 
 Jump to: [deb](#deb) · [file](#file) · [font](#font) · [js-tool](#js-tool) · [npm-package](#npm-package) · [python-sdist](#python-sdist) · [python-wheel](#python-wheel)
@@ -197,7 +197,7 @@ Jump to: [deb](#deb) · [file](#file) · [font](#font) · [js-tool](#js-tool) ·
 | package.json |  | npm | public-toolbox-2 | [npm/package.json](https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-2/main/npm/package.json) | 700 B |
 | package_wheel_bundle.py |  | tools | public-toolbox-1 | [tools/package_wheel_bundle.py](https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-1/main/tools/package_wheel_bundle.py) | 3.7 KB |
 | pptx_preflight.py |  | tools | public-toolbox-1 | [tools/pptx_preflight.py](https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-1/main/tools/pptx_preflight.py) | 2.7 KB |
-| README.md |  |  | public-toolbox-1 | [README.md](https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-1/main/README.md) | 1.5 KB |
+| README.md |  |  | public-toolbox-1 | [README.md](https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-1/main/README.md) | 2.3 KB |
 | README.md |  | store | public-toolbox-1 | [store/README.md](https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-1/main/store/README.md) | 861 B |
 | README.md |  | wheelhouse | public-toolbox-1 | [wheelhouse/README.md](https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-1/main/wheelhouse/README.md) | 783 B |
 | README.md |  | wheelhouse | public-toolbox-1 | [wheelhouse/requirements/render/README.md](https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-1/main/wheelhouse/requirements/render/README.md) | 824 B |

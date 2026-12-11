@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-11 14:23 UTC",
+ "generated": "2026-12-11 14:24 UTC",
  "owner": "silicon-valley-mafia",
  "repos": [
   {
    "repo": "public-toolbox-1",
-   "description": "",
+   "description": "Public toolbox 1: Python wheels (VLSI/data/doc sets, yosys-wasm, pyslang, wavedrom, cairosvg, Telethon) + mount_wheels.py",
    "files": 764,
-   "bytes": 660569322,
+   "bytes": 660570152,
    "store_parts": 584,
    "node_modules_files": 0,
    "truncated": false,
@@ -14,7 +14,7 @@
   },
   {
    "repo": "public-toolbox-2",
-   "description": "",
+   "description": "Public toolbox 2: npm / Node (full node_modules set, PptxGenJS, pptx-automizer, pptx-audit-and-fix)",
    "files": 26283,
    "bytes": 920221803,
    "store_parts": 721,
@@ -24,7 +24,7 @@
   },
   {
    "repo": "public-toolbox-3",
-   "description": "",
+   "description": "Public toolbox 3: other - fonts (Noto, JetBrains Mono, STIX Two, Lato), 7-Zip, Go, ripgrep, split-file scripts",
    "files": 204,
    "bytes": 175585548,
    "store_parts": 153,
@@ -51,7 +51,7 @@
    "group": "",
    "repo": "public-toolbox-1",
    "path": "README.md",
-   "bytes": 1541,
+   "bytes": 2371,
    "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-1/main/README.md"
   },
   {
