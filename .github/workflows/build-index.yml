@@ -1,0 +1,32 @@
+name: build-index
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 */6 * * *"
+  push:
+    branches: [main]
+    paths: ["build_index.py", ".github/workflows/build-index.yml"]
+permissions:
+  contents: write
+concurrency:
+  group: build-index
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - name: Build
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 build_index.py
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add INDEX.md index.json
+          # only the timestamp changed? then skip
+          if git diff --cached --quiet -I '^Generated ' -I '"generated"'; then echo "no content change"; exit 0; fi
+          git commit -q -m "index: rebuild"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && exit 0; sleep 5; done; exit 1
