@@ -45,7 +45,8 @@ A file over 100 MB is always stored this way (95,000,000-byte parts), never skip
 
 **Repo size cap: 5 GB per toolbox repo** (the size GitHub reports, history included; warning from 4 GB).
 Each repo has `fetch/size_cap.py` + a `size-cap` workflow (on push and daily); fetch workflows refuse a push
-that would cross 5 GB. When a repo gets close, its history is restarted with only the latest files.
+that would cross 5 GB. When a repo of a type is full, that type continues in an overflow repo
+(`public-toolbox-<N>b`, then `<N>c` ...), listed here like the others.
 
 Only open-source / redistributable items; upstream licences apply. No PDKs, no
 licensed EDA tools, nothing private.
