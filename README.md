@@ -12,6 +12,7 @@ One place to find every reusable tool in the public `public-toolbox-N` repos of
 | [public-toolbox-2](https://github.com/silicon-valley-mafia/public-toolbox-2) | **npm / Node** (`npm/node_modules`, `js/PptxGenJS`, ...; `sandbox-node22/` = claude.ai sandbox tools + Playwright browsers + Node 22 runtime) | `sandbox-node22/npm/package.json` |
 | [public-toolbox-3](https://github.com/silicon-valley-mafia/public-toolbox-3) | **other**: apps, CLI tools (Go, ripgrep, `cli/rclone/`), **fonts**, scripts | `fetch/fonts.txt` (Google Fonts folder) |
 | [public-toolbox-4](https://github.com/silicon-valley-mafia/public-toolbox-4) | **Linux x86_64 packages**, unpack-and-run without root: Debian (Icarus Verilog, Graphviz) + Ubuntu 24.04 `debs/*-noble/` (LibreOffice, pandoc, poppler, Tesseract, ImageMagick, Java 21, TeX Live, ffmpeg, GCC 13, git, Xvfb, fonts) | `fetch/requests/<name>@<suite>.txt` |
+| [public-toolbox-5](https://github.com/silicon-valley-mafia/public-toolbox-5) | **RPM packages for Azure Linux 3.0** (glibc 2.38), unpack-and-run without root: the RPM equivalent of every toolbox-4 deb (Azure Linux 3.0 repos first, Fedora 39 fallback; `rpms/MAPPING.md`) | `fetch/candidates.txt` |
 
 One repo per TYPE: new sets go into the matching repo above, not into a new repo.
 
@@ -26,6 +27,8 @@ minutes), smoke-tests what it fetched, splits files over 950,000 bytes into
   `tools/mount_wheels.py` (toolbox-1).
 - **Linux binaries**: `python3 tools/unpack_debs.py debs/<set> ~/opt && export PATH=~/opt/bin:$PATH`
   (toolbox-4; check `debs/COMPAT.md` for your glibc).
+- **RPM systems (Azure Linux 3.0)**: `python3 tools/unpack_rpms.py rpms/<set>-f39 ~/opt`, then the `-azl3` set, and
+  `export PATH=~/opt/bin:$PATH` (toolbox-5; results in `rpms/SMOKE-azl3.md`).
 - **1 MB fetch limit**: download `store/parts/<file>.part0001...` in order, join, unzip
   (`python -m zipfile -e joined.zip out/`), check the SHA-256 in `store/MANIFEST.csv`.
 
