@@ -29,3 +29,15 @@ minutes), smoke-tests what it fetched, splits files over 950,000 bytes into
 
 Only open-source / redistributable items; upstream licences apply. No PDKs, no
 licensed EDA tools, nothing private.
+
+## Agents without pip, git or network (fetch through an MCP)
+
+Verified 2026-12-11 by the VLSI Coach (sandbox: no pip/git/DNS, glibc 2.38): `debs/icarus-trixie`
+fetched in slices, joined, SHA-256 checked, unpacked with `unpack_debs.py`, Icarus 12.0 compiled +
+simulated a mux and wrote a VCD.
+
+- Python wheels without pip: fetch the `.whl`, then `tools/mount_wheels.py` (toolbox-1) puts it on `sys.path`.
+- Budget about one MCP call per ~200 KB: fetch big wheels (yowasp-yosys ~18 MB) only when needed.
+- Small files: read them with a call whose result is above ~33.5 KB (e.g. `read_file_padded`) so they
+  arrive as a file in the sandbox instead of inline text.
+- Check `ldd --version` first and pick the matching set in toolbox-4 `debs/COMPAT.md`.
