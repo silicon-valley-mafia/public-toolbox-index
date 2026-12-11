@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-11 15:57 UTC",
+ "generated": "2026-12-11 16:17 UTC",
  "owner": "silicon-valley-mafia",
  "repos": [
   {
    "repo": "public-toolbox-1",
-   "description": "Public toolbox 1: Python wheels (VLSI/data/doc sets, yosys-wasm, pyslang, wavedrom, cairosvg, Telethon) + mount_wheels.py",
+   "description": "Public toolbox 1: Python wheels - VLSI/data/doc sets, yosys-wasm, pyslang, wavedrom, cairosvg, Telethon, + the claude.ai sandbox Python 3.12 set (130 exact pins)",
    "files": 888,
    "bytes": 1198013761,
    "store_parts": 584,
@@ -14,7 +14,7 @@
   },
   {
    "repo": "public-toolbox-2",
-   "description": "Public toolbox 2: npm / Node (full node_modules set, PptxGenJS, pptx-automizer, pptx-audit-and-fix)",
+   "description": "Public toolbox 2: npm / Node - node_modules sets, PptxGenJS, pptx-automizer, + the claude.ai sandbox Node 22 tool set, Playwright Chromium and the Node 22 runtime",
    "files": 53772,
    "bytes": 1210548328,
    "store_parts": 0,
@@ -24,7 +24,7 @@
   },
   {
    "repo": "public-toolbox-3",
-   "description": "Public toolbox 3: other - fonts (Noto, JetBrains Mono, STIX Two, Lato), 7-Zip, Go, ripgrep, split-file scripts",
+   "description": "Public toolbox 3: other - fonts (Noto, JetBrains Mono, STIX Two, Lato), 7-Zip, Go, ripgrep, rclone, split-file scripts",
    "files": 210,
    "bytes": 207332426,
    "store_parts": 153,
@@ -34,7 +34,7 @@
   },
   {
    "repo": "public-toolbox-4",
-   "description": "Public toolbox 4: Linux x86_64 EDA/CLI binaries as unpack-and-run Debian packages (Icarus Verilog, Graphviz) - no root needed",
+   "description": "Public toolbox 4: Linux x86_64 packages, unpack-and-run without root - Debian (Icarus Verilog, Graphviz) + Ubuntu 24.04 (LibreOffice, pandoc, poppler, Tesseract, ImageMagick, Java 21, TeX Live, ffmpeg, GCC 13, git, Xvfb, fonts)",
    "files": 1273,
    "bytes": 1303905197,
    "store_parts": 52,

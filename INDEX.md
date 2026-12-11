@@ -1,6 +1,6 @@
 # Public toolbox index
 
-Generated 2026-12-11 15:57 UTC by `build_index.py` (every 6 h and on demand).
+Generated 2026-12-11 16:17 UTC by `build_index.py` (every 6 h and on demand).
 Machine-readable copy: [`index.json`](index.json). Raw links work without login (1 MB fetch limit? use the
 repo's `store/parts` + `store/MANIFEST.csv`, or read the file in slices).
 
@@ -11,10 +11,10 @@ repo's `store/parts` + `store/MANIFEST.csv`, or read the file in slices).
 
 | repo | holds | files | size | split parts |
 |---|---|---|---|---|
-| [public-toolbox-1](https://github.com/silicon-valley-mafia/public-toolbox-1) | Public toolbox 1: Python wheels (VLSI/data/doc sets, yosys-wasm, pyslang, wavedrom, cairosvg, Telethon) + mount_wheels.py | 888 | 1.1 GB | 584 |
-| [public-toolbox-2](https://github.com/silicon-valley-mafia/public-toolbox-2) | Public toolbox 2: npm / Node (full node_modules set, PptxGenJS, pptx-automizer, pptx-audit-and-fix) | 53,772 | 1.1 GB | 0 |
-| [public-toolbox-3](https://github.com/silicon-valley-mafia/public-toolbox-3) | Public toolbox 3: other - fonts (Noto, JetBrains Mono, STIX Two, Lato), 7-Zip, Go, ripgrep, split-file scripts | 210 | 197.7 MB | 153 |
-| [public-toolbox-4](https://github.com/silicon-valley-mafia/public-toolbox-4) | Public toolbox 4: Linux x86_64 EDA/CLI binaries as unpack-and-run Debian packages (Icarus Verilog, Graphviz) - no root needed | 1,273 | 1.2 GB | 52 |
+| [public-toolbox-1](https://github.com/silicon-valley-mafia/public-toolbox-1) | Public toolbox 1: Python wheels - VLSI/data/doc sets, yosys-wasm, pyslang, wavedrom, cairosvg, Telethon, + the claude.ai sandbox Python 3.12 set (130 exact pins) | 888 | 1.1 GB | 584 |
+| [public-toolbox-2](https://github.com/silicon-valley-mafia/public-toolbox-2) | Public toolbox 2: npm / Node - node_modules sets, PptxGenJS, pptx-automizer, + the claude.ai sandbox Node 22 tool set, Playwright Chromium and the Node 22 runtime | 53,772 | 1.1 GB | 0 |
+| [public-toolbox-3](https://github.com/silicon-valley-mafia/public-toolbox-3) | Public toolbox 3: other - fonts (Noto, JetBrains Mono, STIX Two, Lato), 7-Zip, Go, ripgrep, rclone, split-file scripts | 210 | 197.7 MB | 153 |
+| [public-toolbox-4](https://github.com/silicon-valley-mafia/public-toolbox-4) | Public toolbox 4: Linux x86_64 packages, unpack-and-run without root - Debian (Icarus Verilog, Graphviz) + Ubuntu 24.04 (LibreOffice, pandoc, poppler, Tesseract, ImageMagick, Java 21, TeX Live, ffmpeg, GCC 13, git, Xvfb, fonts) | 1,273 | 1.2 GB | 52 |
 
 Jump to: [deb](#deb) · [file](#file) · [font](#font) · [js-tool](#js-tool) · [npm-package](#npm-package) · [python-sdist](#python-sdist) · [python-wheel](#python-wheel)
 
