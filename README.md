@@ -41,6 +41,11 @@ Anthropic's `/mnt/skills` content, and the sandbox's own runtime folders.
 `fetch/size_guard.py` (its fetch workflow splits anything bigger into `<file>.part01, .part02, ...` +
 `<file>.parts.sha256`) and a `size-guard` workflow that fails on a violation; the index run fails too.
 Rebuild: `cat <file>.part?? > <file> && sha256sum -c <file>.parts.sha256`.
+A file over 100 MB is always stored this way (95,000,000-byte parts), never skipped (rule since 2026-12-12).
+
+**Repo size cap: 5 GB per toolbox repo** (the size GitHub reports, history included; warning from 4 GB).
+Each repo has `fetch/size_cap.py` + a `size-cap` workflow (on push and daily); fetch workflows refuse a push
+that would cross 5 GB. When a repo gets close, its history is restarted with only the latest files.
 
 Only open-source / redistributable items; upstream licences apply. No PDKs, no
 licensed EDA tools, nothing private.
