@@ -13,8 +13,9 @@ One place to find every reusable tool in the public `public-toolbox-N` repos of
 | [public-toolbox-3](https://github.com/silicon-valley-mafia/public-toolbox-3) | **other**: apps, CLI tools (Go, ripgrep, `cli/rclone/`), **fonts**, scripts | `fetch/fonts.txt` (Google Fonts folder) |
 | [public-toolbox-4](https://github.com/silicon-valley-mafia/public-toolbox-4) | **Linux x86_64 packages**, unpack-and-run without root: Debian (Icarus Verilog, Graphviz) + Ubuntu 24.04 `debs/*-noble/` (LibreOffice, pandoc, poppler, Tesseract, ImageMagick, Java 21, TeX Live, ffmpeg, GCC 13, git, Xvfb, fonts) | `fetch/requests/<name>@<suite>.txt` |
 | [public-toolbox-5](https://github.com/silicon-valley-mafia/public-toolbox-5) | **RPM packages for Azure Linux 3.0** (glibc 2.38), unpack-and-run without root: the RPM equivalent of every toolbox-4 deb (Azure Linux 3.0 repos first, Fedora 39 fallback; `rpms/MAPPING.md`) | `fetch/candidates.txt` |
+| [public-toolbox-6](https://github.com/silicon-valley-mafia/public-toolbox-6) | **RPM packages, overflow of toolbox-5**: the ChatGPT-sandbox (Debian 13) equivalent sets `rpms/{azl3,f39}/chatgpt-*` (Azure Linux 3.0 first, Fedora 39 fallback), same `tools/unpack_rpms.py` | `fetch/candidates.txt` |
 
-One repo per TYPE: new sets go into the matching repo above, not into a new repo.
+One repo per TYPE: new sets go into the matching repo above, not into a new repo (only when that type's repo reaches the 5 GB cap does it continue in the next free `public-toolbox-N`).
 
 Each toolbox repo fetches with its own GitHub Actions workflow (public repo = free
 minutes), smoke-tests what it fetched, splits files over 950,000 bytes into
@@ -46,7 +47,8 @@ A file over 100 MB is always stored this way (95,000,000-byte parts), never skip
 **Repo size cap: 5 GB per toolbox repo** (the size GitHub reports, history included; warning from 4 GB).
 Each repo has `fetch/size_cap.py` + a `size-cap` workflow (on push and daily); fetch workflows refuse a push
 that would cross 5 GB. When a repo of a type is full, that type continues in an overflow repo
-(`public-toolbox-<N>b`, then `<N>c` ...), listed here like the others.
+= the **next free `public-toolbox-N`** (names are always `public-toolbox-<number>`), listed here like the others.
+Example: the RPM type continues in public-toolbox-6 (ChatGPT-sandbox sets moved out of -5 on 2026-12-12).
 
 Only open-source / redistributable items; upstream licences apply. No PDKs, no
 licensed EDA tools, nothing private.
