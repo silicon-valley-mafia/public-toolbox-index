@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-11 21:36 UTC",
+ "generated": "2026-12-12 09:33 UTC",
  "owner": "silicon-valley-mafia",
  "repos": [
   {
    "repo": "public-toolbox-1",
    "description": "Public toolbox 1: Python wheels - VLSI/data/doc sets, yosys-wasm, pyslang, wavedrom, cairosvg, Telethon, + the claude.ai sandbox Python 3.12 set (130 exact pins)",
    "files": 1494,
-   "bytes": 3472020774,
+   "bytes": 3472020784,
    "store_parts": 584,
    "node_modules_files": 0,
    "truncated": false,
@@ -15,8 +15,8 @@
   {
    "repo": "public-toolbox-2",
    "description": "Public toolbox 2: npm / Node - node_modules sets, PptxGenJS, pptx-automizer, + the claude.ai sandbox Node 22 tool set, Playwright Chromium and the Node 22 runtime",
-   "files": 52866,
-   "bytes": 1069715544,
+   "files": 52896,
+   "bytes": 1069733685,
    "store_parts": 0,
    "node_modules_files": 25036,
    "truncated": true,
@@ -36,7 +36,7 @@
    "repo": "public-toolbox-4",
    "description": "Public toolbox 4: Linux x86_64 packages, unpack-and-run without root - Debian (Icarus Verilog, Graphviz) + Ubuntu 24.04 (LibreOffice, pandoc, poppler, Tesseract, ImageMagick, Java 21, TeX Live, ffmpeg, GCC 13, git, Xvfb, fonts)",
    "files": 4051,
-   "bytes": 3574114943,
+   "bytes": 3574114953,
    "store_parts": 52,
    "node_modules_files": 0,
    "truncated": false,
@@ -46,7 +46,7 @@
    "repo": "public-toolbox-5",
    "description": "Public toolbox 5: RPM packages (Azure Linux 3.0 first, AlmaLinux 9/EPEL fallback) - RPM equivalents of the toolbox-4 deb sets; every file < 100 MB; usable unpacked without root",
    "files": 5176,
-   "bytes": 3461382491,
+   "bytes": 3461358490,
    "store_parts": 0,
    "node_modules_files": 0,
    "truncated": false,
@@ -55,8 +55,8 @@
   {
    "repo": "public-toolbox-6",
    "description": "Public toolbox 6: RPM sets for Azure Linux 3.0 (overflow of public-toolbox-5) - ChatGPT-sandbox sets. Every file < 100 MB. Index: public-toolbox-index",
-   "files": 4322,
-   "bytes": 5501578119,
+   "files": 4320,
+   "bytes": 5443358005,
    "store_parts": 0,
    "node_modules_files": 0,
    "truncated": false,
@@ -282316,6 +282316,306 @@
   },
   {
    "kind": "file",
+   "name": "every.js",
+   "version": "",
+   "group": "sandbox-node22",
+   "repo": "public-toolbox-2",
+   "path": "sandbox-node22/npm/node_modules/d3-sankey/node_modules/d3-array/src/every.js",
+   "bytes": 265,
+   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-2/main/sandbox-node22/npm/node_modules/d3-sankey/node_modules/d3-array/src/every.js"
+  },
+  {
+   "kind": "file",
+   "name": "extent.js",
+   "version": "",
+   "group": "sandbox-node22",
+   "repo": "public-toolbox-2",
+   "path": "sandbox-node22/npm/node_modules/d3-sankey/node_modules/d3-array/src/extent.js",
+   "bytes": 716,
+   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-2/main/sandbox-node22/npm/node_modules/d3-sankey/node_modules/d3-array/src/extent.js"
+  },
+  {
+   "kind": "file",
+   "name": "filter.js",
+   "version": "",
+   "group": "sandbox-node22",
+   "repo": "public-toolbox-2",
+   "path": "sandbox-node22/npm/node_modules/d3-sankey/node_modules/d3-array/src/filter.js",
+   "bytes": 291,
+   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-2/main/sandbox-node22/npm/node_modules/d3-sankey/node_modules/d3-array/src/filter.js"
+  },
+  {
+   "kind": "file",
+   "name": "fsum.js",
+   "version": "",
+   "group": "sandbox-node22",
+   "repo": "public-toolbox-2",
+   "path": "sandbox-node22/npm/node_modules/d3-sankey/node_modules/d3-array/src/fsum.js",
+   "bytes": 1600,
+   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-2/main/sandbox-node22/npm/node_modules/d3-sankey/node_modules/d3-array/src/fsum.js"
+  },
+  {
+   "kind": "file",
+   "name": "greatest.js",
+   "version": "",
+   "group": "sandbox-node22",
+   "repo": "public-toolbox-2",
+   "path": "sandbox-node22/npm/node_modules/d3-sankey/node_modules/d3-array/src/greatest.js",
+   "bytes": 675,
+   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-2/main/sandbox-node22/npm/node_modules/d3-sankey/node_modules/d3-array/src/greatest.js"
+  },
+  {
+   "kind": "file",
+   "name": "greatestIndex.js",
+   "version": "",
+   "group": "sandbox-node22",
+   "repo": "public-toolbox-2",
+   "path": "sandbox-node22/npm/node_modules/d3-sankey/node_modules/d3-array/src/greatestIndex.js",
+   "bytes": 470,
+   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-2/main/sandbox-node22/npm/node_modules/d3-sankey/node_modules/d3-array/src/greatestIndex.js"
+  },
+  {
+   "kind": "file",
+   "name": "group.js",
+   "version": "",
+   "group": "sandbox-node22",
+   "repo": "public-toolbox-2",
+   "path": "sandbox-node22/npm/node_modules/d3-sankey/node_modules/d3-array/src/group.js",
+   "bytes": 1322,
+   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-2/main/sandbox-node22/npm/node_modules/d3-sankey/node_modules/d3-array/src/group.js"
+  },
+  {
+   "kind": "file",
+   "name": "groupSort.js",
+   "version": "",
+   "group": "sandbox-node22",
+   "repo": "public-toolbox-2",
+   "path": "sandbox-node22/npm/node_modules/d3-sankey/node_modules/d3-array/src/groupSort.js",
+   "bytes": 429,
+   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-2/main/sandbox-node22/npm/node_modules/d3-sankey/node_modules/d3-array/src/groupSort.js"
+  },
+  {
+   "kind": "file",
+   "name": "identity.js",
+   "version": "",
+   "group": "sandbox-node22",
+   "repo": "public-toolbox-2",
+   "path": "sandbox-node22/npm/node_modules/d3-sankey/node_modules/d3-array/src/identity.js",
+   "bytes": 43,
+   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-2/main/sandbox-node22/npm/node_modules/d3-sankey/node_modules/d3-array/src/identity.js"
+  },
+  {
+   "kind": "file",
+   "name": "index.js",
+   "version": "",
+   "group": "sandbox-node22",
+   "repo": "public-toolbox-2",
+   "path": "sandbox-node22/npm/node_modules/d3-sankey/node_modules/d3-array/src/index.js",
+   "bytes": 2871,
+   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-2/main/sandbox-node22/npm/node_modules/d3-sankey/node_modules/d3-array/src/index.js"
+  },
+  {
+   "kind": "file",
+   "name": "intersection.js",
+   "version": "",
+   "group": "sandbox-node22",
+   "repo": "public-toolbox-2",
+   "path": "sandbox-node22/npm/node_modules/d3-sankey/node_modules/d3-array/src/intersection.js",
+   "bytes": 334,
+   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-2/main/sandbox-node22/npm/node_modules/d3-sankey/node_modules/d3-array/src/intersection.js"
+  },
+  {
+   "kind": "file",
+   "name": "least.js",
+   "version": "",
+   "group": "sandbox-node22",
+   "repo": "public-toolbox-2",
+   "path": "sandbox-node22/npm/node_modules/d3-sankey/node_modules/d3-array/src/least.js",
+   "bytes": 672,
+   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-2/main/sandbox-node22/npm/node_modules/d3-sankey/node_modules/d3-array/src/least.js"
+  },
+  {
+   "kind": "file",
+   "name": "leastIndex.js",
+   "version": "",
+   "group": "sandbox-node22",
+   "repo": "public-toolbox-2",
+   "path": "sandbox-node22/npm/node_modules/d3-sankey/node_modules/d3-array/src/leastIndex.js",
+   "bytes": 467,
+   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-2/main/sandbox-node22/npm/node_modules/d3-sankey/node_modules/d3-array/src/leastIndex.js"
+  },
+  {
+   "kind": "file",
+   "name": "map.js",
+   "version": "",
+   "group": "sandbox-node22",
+   "repo": "public-toolbox-2",
+   "path": "sandbox-node22/npm/node_modules/d3-sankey/node_modules/d3-array/src/map.js",
+   "bytes": 310,
+   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-2/main/sandbox-node22/npm/node_modules/d3-sankey/node_modules/d3-array/src/map.js"
+  },
+  {
+   "kind": "file",
+   "name": "max.js",
+   "version": "",
+   "group": "sandbox-node22",
+   "repo": "public-toolbox-2",
+   "path": "sandbox-node22/npm/node_modules/d3-sankey/node_modules/d3-array/src/max.js",
+   "bytes": 502,
+   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-2/main/sandbox-node22/npm/node_modules/d3-sankey/node_modules/d3-array/src/max.js"
+  },
+  {
+   "kind": "file",
+   "name": "maxIndex.js",
+   "version": "",
+   "group": "sandbox-node22",
+   "repo": "public-toolbox-2",
+   "path": "sandbox-node22/npm/node_modules/d3-sankey/node_modules/d3-array/src/maxIndex.js",
+   "bytes": 582,
+   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-2/main/sandbox-node22/npm/node_modules/d3-sankey/node_modules/d3-array/src/maxIndex.js"
+  },
+  {
+   "kind": "file",
+   "name": "mean.js",
+   "version": "",
+   "group": "sandbox-node22",
+   "repo": "public-toolbox-2",
+   "path": "sandbox-node22/npm/node_modules/d3-sankey/node_modules/d3-array/src/mean.js",
+   "bytes": 483,
+   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-2/main/sandbox-node22/npm/node_modules/d3-sankey/node_modules/d3-array/src/mean.js"
+  },
+  {
+   "kind": "file",
+   "name": "median.js",
+   "version": "",
+   "group": "sandbox-node22",
+   "repo": "public-toolbox-2",
+   "path": "sandbox-node22/npm/node_modules/d3-sankey/node_modules/d3-array/src/median.js",
+   "bytes": 125,
+   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-2/main/sandbox-node22/npm/node_modules/d3-sankey/node_modules/d3-array/src/median.js"
+  },
+  {
+   "kind": "file",
+   "name": "merge.js",
+   "version": "",
+   "group": "sandbox-node22",
+   "repo": "public-toolbox-2",
+   "path": "sandbox-node22/npm/node_modules/d3-sankey/node_modules/d3-array/src/merge.js",
+   "bytes": 165,
+   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-2/main/sandbox-node22/npm/node_modules/d3-sankey/node_modules/d3-array/src/merge.js"
+  },
+  {
+   "kind": "file",
+   "name": "min.js",
+   "version": "",
+   "group": "sandbox-node22",
+   "repo": "public-toolbox-2",
+   "path": "sandbox-node22/npm/node_modules/d3-sankey/node_modules/d3-array/src/min.js",
+   "bytes": 502,
+   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-2/main/sandbox-node22/npm/node_modules/d3-sankey/node_modules/d3-array/src/min.js"
+  },
+  {
+   "kind": "file",
+   "name": "minIndex.js",
+   "version": "",
+   "group": "sandbox-node22",
+   "repo": "public-toolbox-2",
+   "path": "sandbox-node22/npm/node_modules/d3-sankey/node_modules/d3-array/src/minIndex.js",
+   "bytes": 582,
+   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-2/main/sandbox-node22/npm/node_modules/d3-sankey/node_modules/d3-array/src/minIndex.js"
+  },
+  {
+   "kind": "file",
+   "name": "nice.js",
+   "version": "",
+   "group": "sandbox-node22",
+   "repo": "public-toolbox-2",
+   "path": "sandbox-node22/npm/node_modules/d3-sankey/node_modules/d3-array/src/nice.js",
+   "bytes": 535,
+   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-2/main/sandbox-node22/npm/node_modules/d3-sankey/node_modules/d3-array/src/nice.js"
+  },
+  {
+   "kind": "file",
+   "name": "number.js",
+   "version": "",
+   "group": "sandbox-node22",
+   "repo": "public-toolbox-2",
+   "path": "sandbox-node22/npm/node_modules/d3-sankey/node_modules/d3-array/src/number.js",
+   "bytes": 458,
+   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-2/main/sandbox-node22/npm/node_modules/d3-sankey/node_modules/d3-array/src/number.js"
+  },
+  {
+   "kind": "file",
+   "name": "pairs.js",
+   "version": "",
+   "group": "sandbox-node22",
+   "repo": "public-toolbox-2",
+   "path": "sandbox-node22/npm/node_modules/d3-sankey/node_modules/d3-array/src/pairs.js",
+   "bytes": 307,
+   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-2/main/sandbox-node22/npm/node_modules/d3-sankey/node_modules/d3-array/src/pairs.js"
+  },
+  {
+   "kind": "file",
+   "name": "permute.js",
+   "version": "",
+   "group": "sandbox-node22",
+   "repo": "public-toolbox-2",
+   "path": "sandbox-node22/npm/node_modules/d3-sankey/node_modules/d3-array/src/permute.js",
+   "bytes": 89,
+   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-2/main/sandbox-node22/npm/node_modules/d3-sankey/node_modules/d3-array/src/permute.js"
+  },
+  {
+   "kind": "file",
+   "name": "quantile.js",
+   "version": "",
+   "group": "sandbox-node22",
+   "repo": "public-toolbox-2",
+   "path": "sandbox-node22/npm/node_modules/d3-sankey/node_modules/d3-array/src/quantile.js",
+   "bytes": 1038,
+   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-2/main/sandbox-node22/npm/node_modules/d3-sankey/node_modules/d3-array/src/quantile.js"
+  },
+  {
+   "kind": "file",
+   "name": "quickselect.js",
+   "version": "",
+   "group": "sandbox-node22",
+   "repo": "public-toolbox-2",
+   "path": "sandbox-node22/npm/node_modules/d3-sankey/node_modules/d3-array/src/quickselect.js",
+   "bytes": 1311,
+   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-2/main/sandbox-node22/npm/node_modules/d3-sankey/node_modules/d3-array/src/quickselect.js"
+  },
+  {
+   "kind": "file",
+   "name": "range.js",
+   "version": "",
+   "group": "sandbox-node22",
+   "repo": "public-toolbox-2",
+   "path": "sandbox-node22/npm/node_modules/d3-sankey/node_modules/d3-array/src/range.js",
+   "bytes": 344,
+   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-2/main/sandbox-node22/npm/node_modules/d3-sankey/node_modules/d3-array/src/range.js"
+  },
+  {
+   "kind": "file",
+   "name": "reduce.js",
+   "version": "",
+   "group": "sandbox-node22",
+   "repo": "public-toolbox-2",
+   "path": "sandbox-node22/npm/node_modules/d3-sankey/node_modules/d3-array/src/reduce.js",
+   "bytes": 460,
+   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-2/main/sandbox-node22/npm/node_modules/d3-sankey/node_modules/d3-array/src/reduce.js"
+  },
+  {
+   "kind": "file",
+   "name": "reverse.js",
+   "version": "",
+   "group": "sandbox-node22",
+   "repo": "public-toolbox-2",
+   "path": "sandbox-node22/npm/node_modules/d3-sankey/node_modules/d3-array/src/reverse.js",
+   "bytes": 183,
+   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-2/main/sandbox-node22/npm/node_modules/d3-sankey/node_modules/d3-array/src/reverse.js"
+  },
+  {
+   "kind": "file",
    "name": "ADDED-2026-12-11.txt",
    "version": "",
    "group": "",
@@ -323711,7 +324011,7 @@
    "group": "rpms",
    "repo": "public-toolbox-5",
    "path": "rpms/MAPPING.md",
-   "bytes": 21343,
+   "bytes": 9349,
    "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-5/main/rpms/MAPPING.md"
   },
   {
@@ -323731,7 +324031,7 @@
    "group": "rpms",
    "repo": "public-toolbox-5",
    "path": "rpms/SMOKE-azl3.md",
-   "bytes": 3625,
+   "bytes": 3716,
    "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-5/main/rpms/SMOKE-azl3.md"
   },
   {
@@ -375061,7 +375361,7 @@
    "group": "tools",
    "repo": "public-toolbox-5",
    "path": "tools/unpack_rpms.py",
-   "bytes": 20843,
+   "bytes": 22477,
    "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-5/main/tools/unpack_rpms.py"
   },
   {
@@ -375121,7 +375421,7 @@
    "group": "",
    "repo": "public-toolbox-5",
    "path": "tree.txt",
-   "bytes": 406653,
+   "bytes": 406652,
    "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-5/main/tree.txt"
   },
   {
@@ -375131,8 +375431,18 @@
    "group": "",
    "repo": "public-toolbox-6",
    "path": "README.md",
-   "bytes": 1478,
+   "bytes": 2231,
    "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/README.md"
+  },
+  {
+   "kind": "file",
+   "name": "MAPPING.md",
+   "version": "",
+   "group": "rpms",
+   "repo": "public-toolbox-6",
+   "path": "rpms/MAPPING.md",
+   "bytes": 12477,
+   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/MAPPING.md"
   },
   {
    "kind": "file",
@@ -375143,6 +375453,16 @@
    "path": "rpms/NOTE.md",
    "bytes": 1332,
    "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/NOTE.md"
+  },
+  {
+   "kind": "file",
+   "name": "SMOKE-azl3.md",
+   "version": "",
+   "group": "rpms",
+   "repo": "public-toolbox-6",
+   "path": "rpms/SMOKE-azl3.md",
+   "bytes": 2736,
+   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/SMOKE-azl3.md"
   },
   {
    "kind": "file",
@@ -382401,7 +382721,7 @@
    "group": "rpms",
    "repo": "public-toolbox-6",
    "path": "rpms/azl3/chatgpt-media/MANIFEST.txt",
-   "bytes": 2640,
+   "bytes": 667,
    "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/azl3/chatgpt-media/MANIFEST.txt"
   },
   {
@@ -382416,96 +382736,6 @@
   },
   {
    "kind": "file",
-   "name": "audit-libs-3.1.2-1.azl3.x86_64.rpm",
-   "version": "",
-   "group": "rpms",
-   "repo": "public-toolbox-6",
-   "path": "rpms/azl3/chatgpt-media/audit-libs-3.1.2-1.azl3.x86_64.rpm",
-   "bytes": 132570,
-   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/azl3/chatgpt-media/audit-libs-3.1.2-1.azl3.x86_64.rpm"
-  },
-  {
-   "kind": "file",
-   "name": "cracklib-2.9.11-1.azl3.x86_64.rpm",
-   "version": "",
-   "group": "rpms",
-   "repo": "public-toolbox-6",
-   "path": "rpms/azl3/chatgpt-media/cracklib-2.9.11-1.azl3.x86_64.rpm",
-   "bytes": 38973,
-   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/azl3/chatgpt-media/cracklib-2.9.11-1.azl3.x86_64.rpm"
-  },
-  {
-   "kind": "file",
-   "name": "cracklib-dicts-2.9.11-1.azl3.x86_64.rpm",
-   "version": "",
-   "group": "rpms",
-   "repo": "public-toolbox-6",
-   "path": "rpms/azl3/chatgpt-media/cracklib-dicts-2.9.11-1.azl3.x86_64.rpm",
-   "bytes": 4153687,
-   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/azl3/chatgpt-media/cracklib-dicts-2.9.11-1.azl3.x86_64.rpm"
-  },
-  {
-   "kind": "file",
-   "name": "cryptsetup-libs-2.4.3-6.azl3.x86_64.rpm",
-   "version": "",
-   "group": "rpms",
-   "repo": "public-toolbox-6",
-   "path": "rpms/azl3/chatgpt-media/cryptsetup-libs-2.4.3-6.azl3.x86_64.rpm",
-   "bytes": 524804,
-   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/azl3/chatgpt-media/cryptsetup-libs-2.4.3-6.azl3.x86_64.rpm"
-  },
-  {
-   "kind": "file",
-   "name": "dbus-1.15.8-3.azl3.x86_64.rpm",
-   "version": "",
-   "group": "rpms",
-   "repo": "public-toolbox-6",
-   "path": "rpms/azl3/chatgpt-media/dbus-1.15.8-3.azl3.x86_64.rpm",
-   "bytes": 442750,
-   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/azl3/chatgpt-media/dbus-1.15.8-3.azl3.x86_64.rpm"
-  },
-  {
-   "kind": "file",
-   "name": "device-mapper-libs-2.03.23-1.azl3.x86_64.rpm",
-   "version": "",
-   "group": "rpms",
-   "repo": "public-toolbox-6",
-   "path": "rpms/azl3/chatgpt-media/device-mapper-libs-2.03.23-1.azl3.x86_64.rpm",
-   "bytes": 191328,
-   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/azl3/chatgpt-media/device-mapper-libs-2.03.23-1.azl3.x86_64.rpm"
-  },
-  {
-   "kind": "file",
-   "name": "diffutils-3.10-1.azl3.x86_64.rpm",
-   "version": "",
-   "group": "rpms",
-   "repo": "public-toolbox-6",
-   "path": "rpms/azl3/chatgpt-media/diffutils-3.10-1.azl3.x86_64.rpm",
-   "bytes": 365835,
-   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/azl3/chatgpt-media/diffutils-3.10-1.azl3.x86_64.rpm"
-  },
-  {
-   "kind": "file",
-   "name": "elfutils-0.189-6.azl3.x86_64.rpm",
-   "version": "",
-   "group": "rpms",
-   "repo": "public-toolbox-6",
-   "path": "rpms/azl3/chatgpt-media/elfutils-0.189-6.azl3.x86_64.rpm",
-   "bytes": 815024,
-   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/azl3/chatgpt-media/elfutils-0.189-6.azl3.x86_64.rpm"
-  },
-  {
-   "kind": "file",
-   "name": "elfutils-default-yama-scope-0.189-6.azl3.noarch.rpm",
-   "version": "",
-   "group": "rpms",
-   "repo": "public-toolbox-6",
-   "path": "rpms/azl3/chatgpt-media/elfutils-default-yama-scope-0.189-6.azl3.noarch.rpm",
-   "bytes": 9285,
-   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/azl3/chatgpt-media/elfutils-default-yama-scope-0.189-6.azl3.noarch.rpm"
-  },
-  {
-   "kind": "file",
    "name": "espeak-ng-1.52.0-2.azl3.x86_64.rpm",
    "version": "",
    "group": "rpms",
@@ -382513,16 +382743,6 @@
    "path": "rpms/azl3/chatgpt-media/espeak-ng-1.52.0-2.azl3.x86_64.rpm",
    "bytes": 11091424,
    "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/azl3/chatgpt-media/espeak-ng-1.52.0-2.azl3.x86_64.rpm"
-  },
-  {
-   "kind": "file",
-   "name": "file-libs-5.45-1.azl3.x86_64.rpm",
-   "version": "",
-   "group": "rpms",
-   "repo": "public-toolbox-6",
-   "path": "rpms/azl3/chatgpt-media/file-libs-5.45-1.azl3.x86_64.rpm",
-   "bytes": 429552,
-   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/azl3/chatgpt-media/file-libs-5.45-1.azl3.x86_64.rpm"
   },
   {
    "kind": "file",
@@ -382546,26 +382766,6 @@
   },
   {
    "kind": "file",
-   "name": "gcc-13.2.0-8.azl3.x86_64.rpm",
-   "version": "",
-   "group": "rpms",
-   "repo": "public-toolbox-6",
-   "path": "rpms/azl3/chatgpt-media/gcc-13.2.0-8.azl3.x86_64.rpm",
-   "bytes": 53026608,
-   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/azl3/chatgpt-media/gcc-13.2.0-8.azl3.x86_64.rpm"
-  },
-  {
-   "kind": "file",
-   "name": "gcc-c++-13.2.0-8.azl3.x86_64.rpm",
-   "version": "",
-   "group": "rpms",
-   "repo": "public-toolbox-6",
-   "path": "rpms/azl3/chatgpt-media/gcc-c++-13.2.0-8.azl3.x86_64.rpm",
-   "bytes": 14627636,
-   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/azl3/chatgpt-media/gcc-c%2B%2B-13.2.0-8.azl3.x86_64.rpm"
-  },
-  {
-   "kind": "file",
    "name": "gdbm-1.23-1.azl3.x86_64.rpm",
    "version": "",
    "group": "rpms",
@@ -382573,36 +382773,6 @@
    "path": "rpms/azl3/chatgpt-media/gdbm-1.23-1.azl3.x86_64.rpm",
    "bytes": 152901,
    "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/azl3/chatgpt-media/gdbm-1.23-1.azl3.x86_64.rpm"
-  },
-  {
-   "kind": "file",
-   "name": "gsm-1.0.22-1.azl3.x86_64.rpm",
-   "version": "",
-   "group": "rpms",
-   "repo": "public-toolbox-6",
-   "path": "rpms/azl3/chatgpt-media/gsm-1.0.22-1.azl3.x86_64.rpm",
-   "bytes": 45972,
-   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/azl3/chatgpt-media/gsm-1.0.22-1.azl3.x86_64.rpm"
-  },
-  {
-   "kind": "file",
-   "name": "json-c-0.17-1.azl3.x86_64.rpm",
-   "version": "",
-   "group": "rpms",
-   "repo": "public-toolbox-6",
-   "path": "rpms/azl3/chatgpt-media/json-c-0.17-1.azl3.x86_64.rpm",
-   "bytes": 46910,
-   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/azl3/chatgpt-media/json-c-0.17-1.azl3.x86_64.rpm"
-  },
-  {
-   "kind": "file",
-   "name": "kmod-30-1.azl3.x86_64.rpm",
-   "version": "",
-   "group": "rpms",
-   "repo": "public-toolbox-6",
-   "path": "rpms/azl3/chatgpt-media/kmod-30-1.azl3.x86_64.rpm",
-   "bytes": 124344,
-   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/azl3/chatgpt-media/kmod-30-1.azl3.x86_64.rpm"
   },
   {
    "kind": "file",
@@ -382626,146 +382796,6 @@
   },
   {
    "kind": "file",
-   "name": "libXau-1.0.11-1.azl3.x86_64.rpm",
-   "version": "",
-   "group": "rpms",
-   "repo": "public-toolbox-6",
-   "path": "rpms/azl3/chatgpt-media/libXau-1.0.11-1.azl3.x86_64.rpm",
-   "bytes": 41093,
-   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/azl3/chatgpt-media/libXau-1.0.11-1.azl3.x86_64.rpm"
-  },
-  {
-   "kind": "file",
-   "name": "libao-1.2.0-24.azl3.x86_64.rpm",
-   "version": "",
-   "group": "rpms",
-   "repo": "public-toolbox-6",
-   "path": "rpms/azl3/chatgpt-media/libao-1.2.0-24.azl3.x86_64.rpm",
-   "bytes": 68183,
-   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/azl3/chatgpt-media/libao-1.2.0-24.azl3.x86_64.rpm"
-  },
-  {
-   "kind": "file",
-   "name": "libasyncns-0.8-19.azl3.x86_64.rpm",
-   "version": "",
-   "group": "rpms",
-   "repo": "public-toolbox-6",
-   "path": "rpms/azl3/chatgpt-media/libasyncns-0.8-19.azl3.x86_64.rpm",
-   "bytes": 35291,
-   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/azl3/chatgpt-media/libasyncns-0.8-19.azl3.x86_64.rpm"
-  },
-  {
-   "kind": "file",
-   "name": "libbpf-1.5.0-2.azl3.x86_64.rpm",
-   "version": "",
-   "group": "rpms",
-   "repo": "public-toolbox-6",
-   "path": "rpms/azl3/chatgpt-media/libbpf-1.5.0-2.azl3.x86_64.rpm",
-   "bytes": 214245,
-   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/azl3/chatgpt-media/libbpf-1.5.0-2.azl3.x86_64.rpm"
-  },
-  {
-   "kind": "file",
-   "name": "libcap-ng-0.8.4-1.azl3.x86_64.rpm",
-   "version": "",
-   "group": "rpms",
-   "repo": "public-toolbox-6",
-   "path": "rpms/azl3/chatgpt-media/libcap-ng-0.8.4-1.azl3.x86_64.rpm",
-   "bytes": 53873,
-   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/azl3/chatgpt-media/libcap-ng-0.8.4-1.azl3.x86_64.rpm"
-  },
-  {
-   "kind": "file",
-   "name": "libgcc-atomic-13.2.0-8.azl3.x86_64.rpm",
-   "version": "",
-   "group": "rpms",
-   "repo": "public-toolbox-6",
-   "path": "rpms/azl3/chatgpt-media/libgcc-atomic-13.2.0-8.azl3.x86_64.rpm",
-   "bytes": 28579,
-   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/azl3/chatgpt-media/libgcc-atomic-13.2.0-8.azl3.x86_64.rpm"
-  },
-  {
-   "kind": "file",
-   "name": "libgcc-devel-13.2.0-8.azl3.x86_64.rpm",
-   "version": "",
-   "group": "rpms",
-   "repo": "public-toolbox-6",
-   "path": "rpms/azl3/chatgpt-media/libgcc-devel-13.2.0-8.azl3.x86_64.rpm",
-   "bytes": 72265,
-   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/azl3/chatgpt-media/libgcc-devel-13.2.0-8.azl3.x86_64.rpm"
-  },
-  {
-   "kind": "file",
-   "name": "libgomp-13.2.0-8.azl3.x86_64.rpm",
-   "version": "",
-   "group": "rpms",
-   "repo": "public-toolbox-6",
-   "path": "rpms/azl3/chatgpt-media/libgomp-13.2.0-8.azl3.x86_64.rpm",
-   "bytes": 177325,
-   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/azl3/chatgpt-media/libgomp-13.2.0-8.azl3.x86_64.rpm"
-  },
-  {
-   "kind": "file",
-   "name": "libgomp-devel-13.2.0-8.azl3.x86_64.rpm",
-   "version": "",
-   "group": "rpms",
-   "repo": "public-toolbox-6",
-   "path": "rpms/azl3/chatgpt-media/libgomp-devel-13.2.0-8.azl3.x86_64.rpm",
-   "bytes": 181484,
-   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/azl3/chatgpt-media/libgomp-devel-13.2.0-8.azl3.x86_64.rpm"
-  },
-  {
-   "kind": "file",
-   "name": "libid3tag-0.16.3-7.azl3.x86_64.rpm",
-   "version": "",
-   "group": "rpms",
-   "repo": "public-toolbox-6",
-   "path": "rpms/azl3/chatgpt-media/libid3tag-0.16.3-7.azl3.x86_64.rpm",
-   "bytes": 59473,
-   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/azl3/chatgpt-media/libid3tag-0.16.3-7.azl3.x86_64.rpm"
-  },
-  {
-   "kind": "file",
-   "name": "libidn2-2.3.4-5.azl3.x86_64.rpm",
-   "version": "",
-   "group": "rpms",
-   "repo": "public-toolbox-6",
-   "path": "rpms/azl3/chatgpt-media/libidn2-2.3.4-5.azl3.x86_64.rpm",
-   "bytes": 175341,
-   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/azl3/chatgpt-media/libidn2-2.3.4-5.azl3.x86_64.rpm"
-  },
-  {
-   "kind": "file",
-   "name": "libltdl-2.4.7-2.azl3.x86_64.rpm",
-   "version": "",
-   "group": "rpms",
-   "repo": "public-toolbox-6",
-   "path": "rpms/azl3/chatgpt-media/libltdl-2.4.7-2.azl3.x86_64.rpm",
-   "bytes": 29055,
-   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/azl3/chatgpt-media/libltdl-2.4.7-2.azl3.x86_64.rpm"
-  },
-  {
-   "kind": "file",
-   "name": "libmad-0.16.4-1.azl3.x86_64.rpm",
-   "version": "",
-   "group": "rpms",
-   "repo": "public-toolbox-6",
-   "path": "rpms/azl3/chatgpt-media/libmad-0.16.4-1.azl3.x86_64.rpm",
-   "bytes": 94097,
-   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/azl3/chatgpt-media/libmad-0.16.4-1.azl3.x86_64.rpm"
-  },
-  {
-   "kind": "file",
-   "name": "libmpc-1.3.1-1.azl3.x86_64.rpm",
-   "version": "",
-   "group": "rpms",
-   "repo": "public-toolbox-6",
-   "path": "rpms/azl3/chatgpt-media/libmpc-1.3.1-1.azl3.x86_64.rpm",
-   "bytes": 111514,
-   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/azl3/chatgpt-media/libmpc-1.3.1-1.azl3.x86_64.rpm"
-  },
-  {
-   "kind": "file",
    "name": "libogg-1.3.4-4.azl3.x86_64.rpm",
    "version": "",
    "group": "rpms",
@@ -382786,86 +382816,6 @@
   },
   {
    "kind": "file",
-   "name": "libpng-1.6.58-1.azl3.x86_64.rpm",
-   "version": "",
-   "group": "rpms",
-   "repo": "public-toolbox-6",
-   "path": "rpms/azl3/chatgpt-media/libpng-1.6.58-1.azl3.x86_64.rpm",
-   "bytes": 159978,
-   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/azl3/chatgpt-media/libpng-1.6.58-1.azl3.x86_64.rpm"
-  },
-  {
-   "kind": "file",
-   "name": "libpwquality-1.4.5-2.azl3.x86_64.rpm",
-   "version": "",
-   "group": "rpms",
-   "repo": "public-toolbox-6",
-   "path": "rpms/azl3/chatgpt-media/libpwquality-1.4.5-2.azl3.x86_64.rpm",
-   "bytes": 120194,
-   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/azl3/chatgpt-media/libpwquality-1.4.5-2.azl3.x86_64.rpm"
-  },
-  {
-   "kind": "file",
-   "name": "libseccomp-2.5.6-1.azl3.x86_64.rpm",
-   "version": "",
-   "group": "rpms",
-   "repo": "public-toolbox-6",
-   "path": "rpms/azl3/chatgpt-media/libseccomp-2.5.6-1.azl3.x86_64.rpm",
-   "bytes": 77109,
-   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/azl3/chatgpt-media/libseccomp-2.5.6-1.azl3.x86_64.rpm"
-  },
-  {
-   "kind": "file",
-   "name": "libsndfile-1.2.2-7.azl3.x86_64.rpm",
-   "version": "",
-   "group": "rpms",
-   "repo": "public-toolbox-6",
-   "path": "rpms/azl3/chatgpt-media/libsndfile-1.2.2-7.azl3.x86_64.rpm",
-   "bytes": 224333,
-   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/azl3/chatgpt-media/libsndfile-1.2.2-7.azl3.x86_64.rpm"
-  },
-  {
-   "kind": "file",
-   "name": "libstdc++-devel-13.2.0-8.azl3.x86_64.rpm",
-   "version": "",
-   "group": "rpms",
-   "repo": "public-toolbox-6",
-   "path": "rpms/azl3/chatgpt-media/libstdc++-devel-13.2.0-8.azl3.x86_64.rpm",
-   "bytes": 3019434,
-   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/azl3/chatgpt-media/libstdc%2B%2B-devel-13.2.0-8.azl3.x86_64.rpm"
-  },
-  {
-   "kind": "file",
-   "name": "libunistring-1.1-1.azl3.x86_64.rpm",
-   "version": "",
-   "group": "rpms",
-   "repo": "public-toolbox-6",
-   "path": "rpms/azl3/chatgpt-media/libunistring-1.1-1.azl3.x86_64.rpm",
-   "bytes": 1299016,
-   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/azl3/chatgpt-media/libunistring-1.1-1.azl3.x86_64.rpm"
-  },
-  {
-   "kind": "file",
-   "name": "libvorbis-1.3.7-1.azl3.x86_64.rpm",
-   "version": "",
-   "group": "rpms",
-   "repo": "public-toolbox-6",
-   "path": "rpms/azl3/chatgpt-media/libvorbis-1.3.7-1.azl3.x86_64.rpm",
-   "bytes": 235949,
-   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/azl3/chatgpt-media/libvorbis-1.3.7-1.azl3.x86_64.rpm"
-  },
-  {
-   "kind": "file",
-   "name": "libxcb-1.16-1.azl3.x86_64.rpm",
-   "version": "",
-   "group": "rpms",
-   "repo": "public-toolbox-6",
-   "path": "rpms/azl3/chatgpt-media/libxcb-1.16-1.azl3.x86_64.rpm",
-   "bytes": 279801,
-   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/azl3/chatgpt-media/libxcb-1.16-1.azl3.x86_64.rpm"
-  },
-  {
-   "kind": "file",
    "name": "libxcrypt-4.4.36-2.azl3.x86_64.rpm",
    "version": "",
    "group": "rpms",
@@ -382876,46 +382826,6 @@
   },
   {
    "kind": "file",
-   "name": "libxkbcommon-1.6.0-2.azl3.x86_64.rpm",
-   "version": "",
-   "group": "rpms",
-   "repo": "public-toolbox-6",
-   "path": "rpms/azl3/chatgpt-media/libxkbcommon-1.6.0-2.azl3.x86_64.rpm",
-   "bytes": 171973,
-   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/azl3/chatgpt-media/libxkbcommon-1.6.0-2.azl3.x86_64.rpm"
-  },
-  {
-   "kind": "file",
-   "name": "libxml2-2.11.5-11.azl3.x86_64.rpm",
-   "version": "",
-   "group": "rpms",
-   "repo": "public-toolbox-6",
-   "path": "rpms/azl3/chatgpt-media/libxml2-2.11.5-11.azl3.x86_64.rpm",
-   "bytes": 1049277,
-   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/azl3/chatgpt-media/libxml2-2.11.5-11.azl3.x86_64.rpm"
-  },
-  {
-   "kind": "file",
-   "name": "lz4-1.9.4-2.azl3.x86_64.rpm",
-   "version": "",
-   "group": "rpms",
-   "repo": "public-toolbox-6",
-   "path": "rpms/azl3/chatgpt-media/lz4-1.9.4-2.azl3.x86_64.rpm",
-   "bytes": 137593,
-   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/azl3/chatgpt-media/lz4-1.9.4-2.azl3.x86_64.rpm"
-  },
-  {
-   "kind": "file",
-   "name": "mpfr-4.2.1-1.azl3.x86_64.rpm",
-   "version": "",
-   "group": "rpms",
-   "repo": "public-toolbox-6",
-   "path": "rpms/azl3/chatgpt-media/mpfr-4.2.1-1.azl3.x86_64.rpm",
-   "bytes": 377241,
-   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/azl3/chatgpt-media/mpfr-4.2.1-1.azl3.x86_64.rpm"
-  },
-  {
-   "kind": "file",
    "name": "ncurses-6.4-3.azl3.x86_64.rpm",
    "version": "",
    "group": "rpms",
@@ -382923,16 +382833,6 @@
    "path": "rpms/azl3/chatgpt-media/ncurses-6.4-3.azl3.x86_64.rpm",
    "bytes": 431936,
    "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/azl3/chatgpt-media/ncurses-6.4-3.azl3.x86_64.rpm"
-  },
-  {
-   "kind": "file",
-   "name": "pam-1.5.3-5.azl3.x86_64.rpm",
-   "version": "",
-   "group": "rpms",
-   "repo": "public-toolbox-6",
-   "path": "rpms/azl3/chatgpt-media/pam-1.5.3-5.azl3.x86_64.rpm",
-   "bytes": 411220,
-   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/azl3/chatgpt-media/pam-1.5.3-5.azl3.x86_64.rpm"
   },
   {
    "kind": "file",
@@ -382976,16 +382876,6 @@
   },
   {
    "kind": "file",
-   "name": "pulseaudio-libs-16.1-2.azl3.x86_64.rpm",
-   "version": "",
-   "group": "rpms",
-   "repo": "public-toolbox-6",
-   "path": "rpms/azl3/chatgpt-media/pulseaudio-libs-16.1-2.azl3.x86_64.rpm",
-   "bytes": 813971,
-   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/azl3/chatgpt-media/pulseaudio-libs-16.1-2.azl3.x86_64.rpm"
-  },
-  {
-   "kind": "file",
    "name": "python3-3.12.16-2.azl3.x86_64.rpm",
    "version": "",
    "group": "rpms",
@@ -383006,76 +382896,6 @@
   },
   {
    "kind": "file",
-   "name": "sox-14.4.2.0-34.azl3.x86_64.rpm",
-   "version": "",
-   "group": "rpms",
-   "repo": "public-toolbox-6",
-   "path": "rpms/azl3/chatgpt-media/sox-14.4.2.0-34.azl3.x86_64.rpm",
-   "bytes": 476060,
-   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/azl3/chatgpt-media/sox-14.4.2.0-34.azl3.x86_64.rpm"
-  },
-  {
-   "kind": "file",
-   "name": "systemd-libs-255-37.azl3.x86_64.rpm",
-   "version": "",
-   "group": "rpms",
-   "repo": "public-toolbox-6",
-   "path": "rpms/azl3/chatgpt-media/systemd-libs-255-37.azl3.x86_64.rpm",
-   "bytes": 800107,
-   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/azl3/chatgpt-media/systemd-libs-255-37.azl3.x86_64.rpm"
-  },
-  {
-   "kind": "file",
-   "name": "systemd-networkd-255-37.azl3.x86_64.rpm",
-   "version": "",
-   "group": "rpms",
-   "repo": "public-toolbox-6",
-   "path": "rpms/azl3/chatgpt-media/systemd-networkd-255-37.azl3.x86_64.rpm",
-   "bytes": 756460,
-   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/azl3/chatgpt-media/systemd-networkd-255-37.azl3.x86_64.rpm"
-  },
-  {
-   "kind": "file",
-   "name": "systemd-resolved-255-37.azl3.x86_64.rpm",
-   "version": "",
-   "group": "rpms",
-   "repo": "public-toolbox-6",
-   "path": "rpms/azl3/chatgpt-media/systemd-resolved-255-37.azl3.x86_64.rpm",
-   "bytes": 319081,
-   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/azl3/chatgpt-media/systemd-resolved-255-37.azl3.x86_64.rpm"
-  },
-  {
-   "kind": "file",
-   "name": "systemd-rpm-macros-255-37.azl3.noarch.rpm",
-   "version": "",
-   "group": "rpms",
-   "repo": "public-toolbox-6",
-   "path": "rpms/azl3/chatgpt-media/systemd-rpm-macros-255-37.azl3.noarch.rpm",
-   "bytes": 14857,
-   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/azl3/chatgpt-media/systemd-rpm-macros-255-37.azl3.noarch.rpm"
-  },
-  {
-   "kind": "file",
-   "name": "twolame-libs-0.4.0-6.azl3.x86_64.rpm",
-   "version": "",
-   "group": "rpms",
-   "repo": "public-toolbox-6",
-   "path": "rpms/azl3/chatgpt-media/twolame-libs-0.4.0-6.azl3.x86_64.rpm",
-   "bytes": 78705,
-   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/azl3/chatgpt-media/twolame-libs-0.4.0-6.azl3.x86_64.rpm"
-  },
-  {
-   "kind": "file",
-   "name": "util-linux-2.40.2-7.azl3.x86_64.rpm",
-   "version": "",
-   "group": "rpms",
-   "repo": "public-toolbox-6",
-   "path": "rpms/azl3/chatgpt-media/util-linux-2.40.2-7.azl3.x86_64.rpm",
-   "bytes": 2157327,
-   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/azl3/chatgpt-media/util-linux-2.40.2-7.azl3.x86_64.rpm"
-  },
-  {
-   "kind": "file",
    "name": "util-linux-libs-2.40.2-7.azl3.x86_64.rpm",
    "version": "",
    "group": "rpms",
@@ -383083,26 +382903,6 @@
    "path": "rpms/azl3/chatgpt-media/util-linux-libs-2.40.2-7.azl3.x86_64.rpm",
    "bytes": 629777,
    "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/azl3/chatgpt-media/util-linux-libs-2.40.2-7.azl3.x86_64.rpm"
-  },
-  {
-   "kind": "file",
-   "name": "wavpack-5.7.0-4.azl3.x86_64.rpm",
-   "version": "",
-   "group": "rpms",
-   "repo": "public-toolbox-6",
-   "path": "rpms/azl3/chatgpt-media/wavpack-5.7.0-4.azl3.x86_64.rpm",
-   "bytes": 257860,
-   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/azl3/chatgpt-media/wavpack-5.7.0-4.azl3.x86_64.rpm"
-  },
-  {
-   "kind": "file",
-   "name": "xkeyboard-config-2.40-1.azl3.noarch.rpm",
-   "version": "",
-   "group": "rpms",
-   "repo": "public-toolbox-6",
-   "path": "rpms/azl3/chatgpt-media/xkeyboard-config-2.40-1.azl3.noarch.rpm",
-   "bytes": 1131176,
-   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/azl3/chatgpt-media/xkeyboard-config-2.40-1.azl3.noarch.rpm"
   },
   {
    "kind": "file",
@@ -398311,7 +398111,7 @@
    "group": "rpms",
    "repo": "public-toolbox-6",
    "path": "rpms/f39/chatgpt-devlibs/MANIFEST.txt",
-   "bytes": 14590,
+   "bytes": 16267,
    "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/f39/chatgpt-devlibs/MANIFEST.txt"
   },
   {
@@ -398466,6 +398266,26 @@
   },
   {
    "kind": "file",
+   "name": "blosc-1.21.6-1.fc39.x86_64.rpm",
+   "version": "",
+   "group": "rpms",
+   "repo": "public-toolbox-6",
+   "path": "rpms/f39/chatgpt-devlibs/blosc-1.21.6-1.fc39.x86_64.rpm",
+   "bytes": 60015,
+   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/f39/chatgpt-devlibs/blosc-1.21.6-1.fc39.x86_64.rpm"
+  },
+  {
+   "kind": "file",
+   "name": "boost-program-options-1.81.0-11.fc39.x86_64.rpm",
+   "version": "",
+   "group": "rpms",
+   "repo": "public-toolbox-6",
+   "path": "rpms/f39/chatgpt-devlibs/boost-program-options-1.81.0-11.fc39.x86_64.rpm",
+   "bytes": 107226,
+   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/f39/chatgpt-devlibs/boost-program-options-1.81.0-11.fc39.x86_64.rpm"
+  },
+  {
+   "kind": "file",
    "name": "brotli-1.1.0-1.fc39.x86_64.rpm",
    "version": "",
    "group": "rpms",
@@ -398503,6 +398323,16 @@
    "path": "rpms/f39/chatgpt-devlibs/cairo-1.18.0-1.fc39.x86_64.rpm",
    "bytes": 727338,
    "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/f39/chatgpt-devlibs/cairo-1.18.0-1.fc39.x86_64.rpm"
+  },
+  {
+   "kind": "file",
+   "name": "cfitsio-4.3.0-1.fc39.x86_64.rpm",
+   "version": "",
+   "group": "rpms",
+   "repo": "public-toolbox-6",
+   "path": "rpms/f39/chatgpt-devlibs/cfitsio-4.3.0-1.fc39.x86_64.rpm",
+   "bytes": 620990,
+   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/f39/chatgpt-devlibs/cfitsio-4.3.0-1.fc39.x86_64.rpm"
   },
   {
    "kind": "file",
@@ -398616,6 +398446,16 @@
   },
   {
    "kind": "file",
+   "name": "dbus-libs-1.14.10-1.fc39.x86_64.rpm",
+   "version": "",
+   "group": "rpms",
+   "repo": "public-toolbox-6",
+   "path": "rpms/f39/chatgpt-devlibs/dbus-libs-1.14.10-1.fc39.x86_64.rpm",
+   "bytes": 159740,
+   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/f39/chatgpt-devlibs/dbus-libs-1.14.10-1.fc39.x86_64.rpm"
+  },
+  {
+   "kind": "file",
    "name": "default-fonts-core-sans-4.0-9.fc39.noarch.rpm",
    "version": "",
    "group": "rpms",
@@ -398656,6 +398496,16 @@
   },
   {
    "kind": "file",
+   "name": "double-conversion-3.1.5-9.fc39.x86_64.rpm",
+   "version": "",
+   "group": "rpms",
+   "repo": "public-toolbox-6",
+   "path": "rpms/f39/chatgpt-devlibs/double-conversion-3.1.5-9.fc39.x86_64.rpm",
+   "bytes": 49953,
+   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/f39/chatgpt-devlibs/double-conversion-3.1.5-9.fc39.x86_64.rpm"
+  },
+  {
+   "kind": "file",
    "name": "dracut-059-16.fc39.x86_64.rpm",
    "version": "",
    "group": "rpms",
@@ -398663,6 +398513,16 @@
    "path": "rpms/f39/chatgpt-devlibs/dracut-059-16.fc39.x86_64.rpm",
    "bytes": 442102,
    "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/f39/chatgpt-devlibs/dracut-059-16.fc39.x86_64.rpm"
+  },
+  {
+   "kind": "file",
+   "name": "duktape-2.7.0-5.fc39.x86_64.rpm",
+   "version": "",
+   "group": "rpms",
+   "repo": "public-toolbox-6",
+   "path": "rpms/f39/chatgpt-devlibs/duktape-2.7.0-5.fc39.x86_64.rpm",
+   "bytes": 173970,
+   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/f39/chatgpt-devlibs/duktape-2.7.0-5.fc39.x86_64.rpm"
   },
   {
    "kind": "file",
@@ -398916,6 +398776,26 @@
   },
   {
    "kind": "file",
+   "name": "gdal-3.7.3-5.fc39.x86_64.rpm",
+   "version": "",
+   "group": "rpms",
+   "repo": "public-toolbox-6",
+   "path": "rpms/f39/chatgpt-devlibs/gdal-3.7.3-5.fc39.x86_64.rpm",
+   "bytes": 384089,
+   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/f39/chatgpt-devlibs/gdal-3.7.3-5.fc39.x86_64.rpm"
+  },
+  {
+   "kind": "file",
+   "name": "gdal-libs-3.7.3-5.fc39.x86_64.rpm",
+   "version": "",
+   "group": "rpms",
+   "repo": "public-toolbox-6",
+   "path": "rpms/f39/chatgpt-devlibs/gdal-libs-3.7.3-5.fc39.x86_64.rpm",
+   "bytes": 8980574,
+   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/f39/chatgpt-devlibs/gdal-libs-3.7.3-5.fc39.x86_64.rpm"
+  },
+  {
+   "kind": "file",
    "name": "gdbm-libs-1.23-4.fc39.x86_64.rpm",
    "version": "",
    "group": "rpms",
@@ -399066,6 +398946,16 @@
   },
   {
    "kind": "file",
+   "name": "gpsbabel-1.9.0-3.fc39.x86_64.rpm",
+   "version": "",
+   "group": "rpms",
+   "repo": "public-toolbox-6",
+   "path": "rpms/f39/chatgpt-devlibs/gpsbabel-1.9.0-3.fc39.x86_64.rpm",
+   "bytes": 745049,
+   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/f39/chatgpt-devlibs/gpsbabel-1.9.0-3.fc39.x86_64.rpm"
+  },
+  {
+   "kind": "file",
    "name": "graphite2-1.3.14-12.fc39.x86_64.rpm",
    "version": "",
    "group": "rpms",
@@ -399156,6 +399046,16 @@
   },
   {
    "kind": "file",
+   "name": "hdf-libs-4.2.15-13.fc39.x86_64.rpm",
+   "version": "",
+   "group": "rpms",
+   "repo": "public-toolbox-6",
+   "path": "rpms/f39/chatgpt-devlibs/hdf-libs-4.2.15-13.fc39.x86_64.rpm",
+   "bytes": 302129,
+   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/f39/chatgpt-devlibs/hdf-libs-4.2.15-13.fc39.x86_64.rpm"
+  },
+  {
+   "kind": "file",
    "name": "hdf5-1.12.1-12.fc39.x86_64.rpm",
    "version": "",
    "group": "rpms",
@@ -399193,6 +399093,16 @@
    "path": "rpms/f39/chatgpt-devlibs/highway-devel-1.1.0-1.fc39.x86_64.rpm",
    "bytes": 396885,
    "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/f39/chatgpt-devlibs/highway-devel-1.1.0-1.fc39.x86_64.rpm"
+  },
+  {
+   "kind": "file",
+   "name": "imath-3.1.10-1.fc39.x86_64.rpm",
+   "version": "",
+   "group": "rpms",
+   "repo": "public-toolbox-6",
+   "path": "rpms/f39/chatgpt-devlibs/imath-3.1.10-1.fc39.x86_64.rpm",
+   "bytes": 99291,
+   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/f39/chatgpt-devlibs/imath-3.1.10-1.fc39.x86_64.rpm"
   },
   {
    "kind": "file",
@@ -399456,6 +399366,16 @@
   },
   {
    "kind": "file",
+   "name": "libarchive-3.7.1-3.fc39.x86_64.rpm",
+   "version": "",
+   "group": "rpms",
+   "repo": "public-toolbox-6",
+   "path": "rpms/f39/chatgpt-devlibs/libarchive-3.7.1-3.fc39.x86_64.rpm",
+   "bytes": 417102,
+   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/f39/chatgpt-devlibs/libarchive-3.7.1-3.fc39.x86_64.rpm"
+  },
+  {
+   "kind": "file",
    "name": "libargon2-20190702-3.fc39.x86_64.rpm",
    "version": "",
    "group": "rpms",
@@ -399463,6 +399383,26 @@
    "path": "rpms/f39/chatgpt-devlibs/libargon2-20190702-3.fc39.x86_64.rpm",
    "bytes": 28867,
    "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/f39/chatgpt-devlibs/libargon2-20190702-3.fc39.x86_64.rpm"
+  },
+  {
+   "kind": "file",
+   "name": "libarrow-13.0.0-5.fc39.x86_64.rpm",
+   "version": "",
+   "group": "rpms",
+   "repo": "public-toolbox-6",
+   "path": "rpms/f39/chatgpt-devlibs/libarrow-13.0.0-5.fc39.x86_64.rpm",
+   "bytes": 4989757,
+   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/f39/chatgpt-devlibs/libarrow-13.0.0-5.fc39.x86_64.rpm"
+  },
+  {
+   "kind": "file",
+   "name": "libarrow-doc-13.0.0-5.fc39.noarch.rpm",
+   "version": "",
+   "group": "rpms",
+   "repo": "public-toolbox-6",
+   "path": "rpms/f39/chatgpt-devlibs/libarrow-doc-13.0.0-5.fc39.noarch.rpm",
+   "bytes": 27676,
+   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/f39/chatgpt-devlibs/libarrow-doc-13.0.0-5.fc39.noarch.rpm"
   },
   {
    "kind": "file",
@@ -399616,6 +399556,16 @@
   },
   {
    "kind": "file",
+   "name": "libdeflate-1.22-2.fc39.x86_64.rpm",
+   "version": "",
+   "group": "rpms",
+   "repo": "public-toolbox-6",
+   "path": "rpms/f39/chatgpt-devlibs/libdeflate-1.22-2.fc39.x86_64.rpm",
+   "bytes": 68785,
+   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/f39/chatgpt-devlibs/libdeflate-1.22-2.fc39.x86_64.rpm"
+  },
+  {
+   "kind": "file",
    "name": "libeconf-0.5.2-2.fc39.x86_64.rpm",
    "version": "",
    "group": "rpms",
@@ -399666,6 +399616,16 @@
   },
   {
    "kind": "file",
+   "name": "libgeotiff-1.7.1-9.fc39.x86_64.rpm",
+   "version": "",
+   "group": "rpms",
+   "repo": "public-toolbox-6",
+   "path": "rpms/f39/chatgpt-devlibs/libgeotiff-1.7.1-9.fc39.x86_64.rpm",
+   "bytes": 108905,
+   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/f39/chatgpt-devlibs/libgeotiff-1.7.1-9.fc39.x86_64.rpm"
+  },
+  {
+   "kind": "file",
    "name": "libgfortran-13.3.1-3.fc39.x86_64.rpm",
    "version": "",
    "group": "rpms",
@@ -399683,6 +399643,16 @@
    "path": "rpms/f39/chatgpt-devlibs/libgomp-13.3.1-3.fc39.x86_64.rpm",
    "bytes": 337382,
    "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/f39/chatgpt-devlibs/libgomp-13.3.1-3.fc39.x86_64.rpm"
+  },
+  {
+   "kind": "file",
+   "name": "libgta-1.2.1-10.fc39.x86_64.rpm",
+   "version": "",
+   "group": "rpms",
+   "repo": "public-toolbox-6",
+   "path": "rpms/f39/chatgpt-devlibs/libgta-1.2.1-10.fc39.x86_64.rpm",
+   "bytes": 36058,
+   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/f39/chatgpt-devlibs/libgta-1.2.1-10.fc39.x86_64.rpm"
   },
   {
    "kind": "file",
@@ -399806,6 +399776,16 @@
   },
   {
    "kind": "file",
+   "name": "libkml-1.3.0-45.fc39.x86_64.rpm",
+   "version": "",
+   "group": "rpms",
+   "repo": "public-toolbox-6",
+   "path": "rpms/f39/chatgpt-devlibs/libkml-1.3.0-45.fc39.x86_64.rpm",
+   "bytes": 366651,
+   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/f39/chatgpt-devlibs/libkml-1.3.0-45.fc39.x86_64.rpm"
+  },
+  {
+   "kind": "file",
    "name": "liblerc-4.0.0-4.fc39.x86_64.rpm",
    "version": "",
    "group": "rpms",
@@ -399856,6 +399836,16 @@
   },
   {
    "kind": "file",
+   "name": "liborc1-1.9.4-1.fc39.x86_64.rpm",
+   "version": "",
+   "group": "rpms",
+   "repo": "public-toolbox-6",
+   "path": "rpms/f39/chatgpt-devlibs/liborc1-1.9.4-1.fc39.x86_64.rpm",
+   "bytes": 490249,
+   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/f39/chatgpt-devlibs/liborc1-1.9.4-1.fc39.x86_64.rpm"
+  },
+  {
+   "kind": "file",
    "name": "libpkgconf-1.9.5-2.fc39.x86_64.rpm",
    "version": "",
    "group": "rpms",
@@ -399876,6 +399866,26 @@
   },
   {
    "kind": "file",
+   "name": "libpq-15.3-1.fc39.x86_64.rpm",
+   "version": "",
+   "group": "rpms",
+   "repo": "public-toolbox-6",
+   "path": "rpms/f39/chatgpt-devlibs/libpq-15.3-1.fc39.x86_64.rpm",
+   "bytes": 220410,
+   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/f39/chatgpt-devlibs/libpq-15.3-1.fc39.x86_64.rpm"
+  },
+  {
+   "kind": "file",
+   "name": "libproxy-0.5.5-1.fc39.x86_64.rpm",
+   "version": "",
+   "group": "rpms",
+   "repo": "public-toolbox-6",
+   "path": "rpms/f39/chatgpt-devlibs/libproxy-0.5.5-1.fc39.x86_64.rpm",
+   "bytes": 49097,
+   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/f39/chatgpt-devlibs/libproxy-0.5.5-1.fc39.x86_64.rpm"
+  },
+  {
+   "kind": "file",
    "name": "libpsl-0.21.2-4.fc39.x86_64.rpm",
    "version": "",
    "group": "rpms",
@@ -399893,6 +399903,16 @@
    "path": "rpms/f39/chatgpt-devlibs/libpwquality-1.4.5-6.fc39.x86_64.rpm",
    "bytes": 122539,
    "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/f39/chatgpt-devlibs/libpwquality-1.4.5-6.fc39.x86_64.rpm"
+  },
+  {
+   "kind": "file",
+   "name": "libqhull_r-7.2.1-13.fc39.x86_64.rpm",
+   "version": "",
+   "group": "rpms",
+   "repo": "public-toolbox-6",
+   "path": "rpms/f39/chatgpt-devlibs/libqhull_r-7.2.1-13.fc39.x86_64.rpm",
+   "bytes": 170986,
+   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/f39/chatgpt-devlibs/libqhull_r-7.2.1-13.fc39.x86_64.rpm"
   },
   {
    "kind": "file",
@@ -400106,6 +400126,16 @@
   },
   {
    "kind": "file",
+   "name": "libusb1-1.0.27-2.fc39.x86_64.rpm",
+   "version": "",
+   "group": "rpms",
+   "repo": "public-toolbox-6",
+   "path": "rpms/f39/chatgpt-devlibs/libusb1-1.0.27-2.fc39.x86_64.rpm",
+   "bytes": 78036,
+   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/f39/chatgpt-devlibs/libusb1-1.0.27-2.fc39.x86_64.rpm"
+  },
+  {
+   "kind": "file",
    "name": "libutempter-1.2.1-10.fc39.x86_64.rpm",
    "version": "",
    "group": "rpms",
@@ -400286,6 +400316,26 @@
   },
   {
    "kind": "file",
+   "name": "mariadb-connector-c-3.3.8-1.fc39.x86_64.rpm",
+   "version": "",
+   "group": "rpms",
+   "repo": "public-toolbox-6",
+   "path": "rpms/f39/chatgpt-devlibs/mariadb-connector-c-3.3.8-1.fc39.x86_64.rpm",
+   "bytes": 219614,
+   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/f39/chatgpt-devlibs/mariadb-connector-c-3.3.8-1.fc39.x86_64.rpm"
+  },
+  {
+   "kind": "file",
+   "name": "mariadb-connector-c-config-3.3.8-1.fc39.noarch.rpm",
+   "version": "",
+   "group": "rpms",
+   "repo": "public-toolbox-6",
+   "path": "rpms/f39/chatgpt-devlibs/mariadb-connector-c-config-3.3.8-1.fc39.noarch.rpm",
+   "bytes": 8794,
+   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/f39/chatgpt-devlibs/mariadb-connector-c-config-3.3.8-1.fc39.noarch.rpm"
+  },
+  {
+   "kind": "file",
    "name": "memstrack-0.2.5-2.fc39.x86_64.rpm",
    "version": "",
    "group": "rpms",
@@ -400376,6 +400426,16 @@
   },
   {
    "kind": "file",
+   "name": "netcdf-4.9.0-5.fc38.x86_64.rpm",
+   "version": "",
+   "group": "rpms",
+   "repo": "public-toolbox-6",
+   "path": "rpms/f39/chatgpt-devlibs/netcdf-4.9.0-5.fc38.x86_64.rpm",
+   "bytes": 852577,
+   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/f39/chatgpt-devlibs/netcdf-4.9.0-5.fc38.x86_64.rpm"
+  },
+  {
+   "kind": "file",
    "name": "nettle-3.9.1-2.fc39.x86_64.rpm",
    "version": "",
    "group": "rpms",
@@ -400446,6 +400506,16 @@
   },
   {
    "kind": "file",
+   "name": "ogdi-4.1.0-11.fc39.x86_64.rpm",
+   "version": "",
+   "group": "rpms",
+   "repo": "public-toolbox-6",
+   "path": "rpms/f39/chatgpt-devlibs/ogdi-4.1.0-11.fc39.x86_64.rpm",
+   "bytes": 250440,
+   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/f39/chatgpt-devlibs/ogdi-4.1.0-11.fc39.x86_64.rpm"
+  },
+  {
+   "kind": "file",
    "name": "openblas-0.3.21-6.fc39.x86_64.rpm",
    "version": "",
    "group": "rpms",
@@ -400473,6 +400543,16 @@
    "path": "rpms/f39/chatgpt-devlibs/openblas-openmp64-0.3.21-6.fc39.x86_64.rpm",
    "bytes": 5025861,
    "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/f39/chatgpt-devlibs/openblas-openmp64-0.3.21-6.fc39.x86_64.rpm"
+  },
+  {
+   "kind": "file",
+   "name": "openexr-libs-3.1.13-1.fc39.x86_64.rpm",
+   "version": "",
+   "group": "rpms",
+   "repo": "public-toolbox-6",
+   "path": "rpms/f39/chatgpt-devlibs/openexr-libs-3.1.13-1.fc39.x86_64.rpm",
+   "bytes": 1155650,
+   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/f39/chatgpt-devlibs/openexr-libs-3.1.13-1.fc39.x86_64.rpm"
   },
   {
    "kind": "file",
@@ -400523,6 +400603,16 @@
    "path": "rpms/f39/chatgpt-devlibs/openldap-devel-2.6.7-1.fc39.x86_64.rpm",
    "bytes": 747975,
    "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/f39/chatgpt-devlibs/openldap-devel-2.6.7-1.fc39.x86_64.rpm"
+  },
+  {
+   "kind": "file",
+   "name": "openssl-3.1.4-4.fc39.x86_64.rpm",
+   "version": "",
+   "group": "rpms",
+   "repo": "public-toolbox-6",
+   "path": "rpms/f39/chatgpt-devlibs/openssl-3.1.4-4.fc39.x86_64.rpm",
+   "bytes": 1057616,
+   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/f39/chatgpt-devlibs/openssl-3.1.4-4.fc39.x86_64.rpm"
   },
   {
    "kind": "file",
@@ -400596,6 +400686,16 @@
   },
   {
    "kind": "file",
+   "name": "parquet-libs-13.0.0-5.fc39.x86_64.rpm",
+   "version": "",
+   "group": "rpms",
+   "repo": "public-toolbox-6",
+   "path": "rpms/f39/chatgpt-devlibs/parquet-libs-13.0.0-5.fc39.x86_64.rpm",
+   "bytes": 974652,
+   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/f39/chatgpt-devlibs/parquet-libs-13.0.0-5.fc39.x86_64.rpm"
+  },
+  {
+   "kind": "file",
    "name": "pcre2-10.42-1.fc39.2.x86_64.rpm",
    "version": "",
    "group": "rpms",
@@ -400613,6 +400713,16 @@
    "path": "rpms/f39/chatgpt-devlibs/pcre2-syntax-10.42-1.fc39.2.noarch.rpm",
    "bytes": 146338,
    "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/f39/chatgpt-devlibs/pcre2-syntax-10.42-1.fc39.2.noarch.rpm"
+  },
+  {
+   "kind": "file",
+   "name": "pcre2-utf16-10.42-1.fc39.2.x86_64.rpm",
+   "version": "",
+   "group": "rpms",
+   "repo": "public-toolbox-6",
+   "path": "rpms/f39/chatgpt-devlibs/pcre2-utf16-10.42-1.fc39.2.x86_64.rpm",
+   "bytes": 217562,
+   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/f39/chatgpt-devlibs/pcre2-utf16-10.42-1.fc39.2.x86_64.rpm"
   },
   {
    "kind": "file",
@@ -401756,6 +401866,16 @@
   },
   {
    "kind": "file",
+   "name": "protobuf-3.19.6-6.fc39.x86_64.rpm",
+   "version": "",
+   "group": "rpms",
+   "repo": "public-toolbox-6",
+   "path": "rpms/f39/chatgpt-devlibs/protobuf-3.19.6-6.fc39.x86_64.rpm",
+   "bytes": 1035843,
+   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/f39/chatgpt-devlibs/protobuf-3.19.6-6.fc39.x86_64.rpm"
+  },
+  {
+   "kind": "file",
    "name": "publicsuffix-list-dafsa-20240107-1.fc39.noarch.rpm",
    "version": "",
    "group": "rpms",
@@ -401816,6 +401936,46 @@
   },
   {
    "kind": "file",
+   "name": "qt-settings-39.1-1.fc39.noarch.rpm",
+   "version": "",
+   "group": "rpms",
+   "repo": "public-toolbox-6",
+   "path": "rpms/f39/chatgpt-devlibs/qt-settings-39.1-1.fc39.noarch.rpm",
+   "bytes": 9804,
+   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/f39/chatgpt-devlibs/qt-settings-39.1-1.fc39.noarch.rpm"
+  },
+  {
+   "kind": "file",
+   "name": "qt5-filesystem-5.15.14-2.fc39.x86_64.rpm",
+   "version": "",
+   "group": "rpms",
+   "repo": "public-toolbox-6",
+   "path": "rpms/f39/chatgpt-devlibs/qt5-filesystem-5.15.14-2.fc39.x86_64.rpm",
+   "bytes": 10426,
+   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/f39/chatgpt-devlibs/qt5-filesystem-5.15.14-2.fc39.x86_64.rpm"
+  },
+  {
+   "kind": "file",
+   "name": "qt5-qtbase-5.15.14-6.fc39.x86_64.rpm",
+   "version": "",
+   "group": "rpms",
+   "repo": "public-toolbox-6",
+   "path": "rpms/f39/chatgpt-devlibs/qt5-qtbase-5.15.14-6.fc39.x86_64.rpm",
+   "bytes": 3716267,
+   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/f39/chatgpt-devlibs/qt5-qtbase-5.15.14-6.fc39.x86_64.rpm"
+  },
+  {
+   "kind": "file",
+   "name": "qt5-qtbase-common-5.15.14-6.fc39.noarch.rpm",
+   "version": "",
+   "group": "rpms",
+   "repo": "public-toolbox-6",
+   "path": "rpms/f39/chatgpt-devlibs/qt5-qtbase-common-5.15.14-6.fc39.noarch.rpm",
+   "bytes": 12470,
+   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/f39/chatgpt-devlibs/qt5-qtbase-common-5.15.14-6.fc39.noarch.rpm"
+  },
+  {
+   "kind": "file",
    "name": "rav1e-libs-0.7.1-4.fc39.x86_64.rpm",
    "version": "",
    "group": "rpms",
@@ -401823,6 +401983,16 @@
    "path": "rpms/f39/chatgpt-devlibs/rav1e-libs-0.7.1-4.fc39.x86_64.rpm",
    "bytes": 1062636,
    "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/f39/chatgpt-devlibs/rav1e-libs-0.7.1-4.fc39.x86_64.rpm"
+  },
+  {
+   "kind": "file",
+   "name": "re2-20220601-19.fc39.x86_64.rpm",
+   "version": "",
+   "group": "rpms",
+   "repo": "public-toolbox-6",
+   "path": "rpms/f39/chatgpt-devlibs/re2-20220601-19.fc39.x86_64.rpm",
+   "bytes": 204373,
+   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/f39/chatgpt-devlibs/re2-20220601-19.fc39.x86_64.rpm"
   },
   {
    "kind": "file",
@@ -401856,6 +402026,16 @@
   },
   {
    "kind": "file",
+   "name": "shapelib-1.5.0-16.fc39.x86_64.rpm",
+   "version": "",
+   "group": "rpms",
+   "repo": "public-toolbox-6",
+   "path": "rpms/f39/chatgpt-devlibs/shapelib-1.5.0-16.fc39.x86_64.rpm",
+   "bytes": 79204,
+   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/f39/chatgpt-devlibs/shapelib-1.5.0-16.fc39.x86_64.rpm"
+  },
+  {
+   "kind": "file",
    "name": "shared-mime-info-2.2-4.fc39.x86_64.rpm",
    "version": "",
    "group": "rpms",
@@ -401863,6 +402043,16 @@
    "path": "rpms/f39/chatgpt-devlibs/shared-mime-info-2.2-4.fc39.x86_64.rpm",
    "bytes": 389613,
    "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/f39/chatgpt-devlibs/shared-mime-info-2.2-4.fc39.x86_64.rpm"
+  },
+  {
+   "kind": "file",
+   "name": "snappy-1.1.10-2.fc39.x86_64.rpm",
+   "version": "",
+   "group": "rpms",
+   "repo": "public-toolbox-6",
+   "path": "rpms/f39/chatgpt-devlibs/snappy-1.1.10-2.fc39.x86_64.rpm",
+   "bytes": 37807,
+   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/f39/chatgpt-devlibs/snappy-1.1.10-2.fc39.x86_64.rpm"
   },
   {
    "kind": "file",
@@ -401956,6 +402146,16 @@
   },
   {
    "kind": "file",
+   "name": "thrift-0.15.0-3.fc39.x86_64.rpm",
+   "version": "",
+   "group": "rpms",
+   "repo": "public-toolbox-6",
+   "path": "rpms/f39/chatgpt-devlibs/thrift-0.15.0-3.fc39.x86_64.rpm",
+   "bytes": 1595076,
+   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/f39/chatgpt-devlibs/thrift-0.15.0-3.fc39.x86_64.rpm"
+  },
+  {
+   "kind": "file",
    "name": "tpm2-tools-5.5.1-1.fc39.x86_64.rpm",
    "version": "",
    "group": "rpms",
@@ -401986,6 +402186,36 @@
   },
   {
    "kind": "file",
+   "name": "unixODBC-2.3.11-4.fc39.x86_64.rpm",
+   "version": "",
+   "group": "rpms",
+   "repo": "public-toolbox-6",
+   "path": "rpms/f39/chatgpt-devlibs/unixODBC-2.3.11-4.fc39.x86_64.rpm",
+   "bytes": 493251,
+   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/f39/chatgpt-devlibs/unixODBC-2.3.11-4.fc39.x86_64.rpm"
+  },
+  {
+   "kind": "file",
+   "name": "uriparser-0.9.8-1.fc39.x86_64.rpm",
+   "version": "",
+   "group": "rpms",
+   "repo": "public-toolbox-6",
+   "path": "rpms/f39/chatgpt-devlibs/uriparser-0.9.8-1.fc39.x86_64.rpm",
+   "bytes": 58205,
+   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/f39/chatgpt-devlibs/uriparser-0.9.8-1.fc39.x86_64.rpm"
+  },
+  {
+   "kind": "file",
+   "name": "utf8proc-2.7.0-5.fc39.x86_64.rpm",
+   "version": "",
+   "group": "rpms",
+   "repo": "public-toolbox-6",
+   "path": "rpms/f39/chatgpt-devlibs/utf8proc-2.7.0-5.fc39.x86_64.rpm",
+   "bytes": 82152,
+   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/f39/chatgpt-devlibs/utf8proc-2.7.0-5.fc39.x86_64.rpm"
+  },
+  {
+   "kind": "file",
    "name": "util-linux-2.39.4-1.fc39.x86_64.rpm",
    "version": "",
    "group": "rpms",
@@ -402013,6 +402243,16 @@
    "path": "rpms/f39/chatgpt-devlibs/whois-nls-5.5.18-1.fc39.noarch.rpm",
    "bytes": 38875,
    "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/f39/chatgpt-devlibs/whois-nls-5.5.18-1.fc39.noarch.rpm"
+  },
+  {
+   "kind": "file",
+   "name": "xerces-c-3.2.5-1.fc39.x86_64.rpm",
+   "version": "",
+   "group": "rpms",
+   "repo": "public-toolbox-6",
+   "path": "rpms/f39/chatgpt-devlibs/xerces-c-3.2.5-1.fc39.x86_64.rpm",
+   "bytes": 988753,
+   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/f39/chatgpt-devlibs/xerces-c-3.2.5-1.fc39.x86_64.rpm"
   },
   {
    "kind": "file",
@@ -403751,7 +403991,7 @@
    "group": "rpms",
    "repo": "public-toolbox-6",
    "path": "rpms/f39/chatgpt-media/MANIFEST.txt",
-   "bytes": 18135,
+   "bytes": 18316,
    "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/f39/chatgpt-media/MANIFEST.txt"
   },
   {
@@ -405296,6 +405536,16 @@
   },
   {
    "kind": "file",
+   "name": "libao-1.2.0-25.fc39.x86_64.rpm",
+   "version": "",
+   "group": "rpms",
+   "repo": "public-toolbox-6",
+   "path": "rpms/f39/chatgpt-media/libao-1.2.0-25.fc39.x86_64.rpm",
+   "bytes": 53768,
+   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/f39/chatgpt-media/libao-1.2.0-25.fc39.x86_64.rpm"
+  },
+  {
+   "kind": "file",
    "name": "libaom-3.9.0-1.fc39.x86_64.rpm",
    "version": "",
    "group": "rpms",
@@ -405946,6 +406196,16 @@
   },
   {
    "kind": "file",
+   "name": "libid3tag-0.16.2-3.fc39.x86_64.rpm",
+   "version": "",
+   "group": "rpms",
+   "repo": "public-toolbox-6",
+   "path": "rpms/f39/chatgpt-media/libid3tag-0.16.2-3.fc39.x86_64.rpm",
+   "bytes": 52961,
+   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/f39/chatgpt-media/libid3tag-0.16.2-3.fc39.x86_64.rpm"
+  },
+  {
+   "kind": "file",
    "name": "libidn2-2.3.7-1.fc39.x86_64.rpm",
    "version": "",
    "group": "rpms",
@@ -406083,6 +406343,16 @@
    "path": "rpms/f39/chatgpt-media/liblerc-4.0.0-4.fc39.x86_64.rpm",
    "bytes": 205826,
    "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/f39/chatgpt-media/liblerc-4.0.0-4.fc39.x86_64.rpm"
+  },
+  {
+   "kind": "file",
+   "name": "libmad-0.15.1b-36.fc39.x86_64.rpm",
+   "version": "",
+   "group": "rpms",
+   "repo": "public-toolbox-6",
+   "path": "rpms/f39/chatgpt-media/libmad-0.15.1b-36.fc39.x86_64.rpm",
+   "bytes": 84398,
+   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/f39/chatgpt-media/libmad-0.15.1b-36.fc39.x86_64.rpm"
   },
   {
    "kind": "file",
@@ -407366,6 +407636,16 @@
   },
   {
    "kind": "file",
+   "name": "opusfile-0.12-10.fc39.x86_64.rpm",
+   "version": "",
+   "group": "rpms",
+   "repo": "public-toolbox-6",
+   "path": "rpms/f39/chatgpt-media/opusfile-0.12-10.fc39.x86_64.rpm",
+   "bytes": 55232,
+   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/f39/chatgpt-media/opusfile-0.12-10.fc39.x86_64.rpm"
+  },
+  {
+   "kind": "file",
    "name": "orc-0.4.33-3.fc39.x86_64.rpm",
    "version": "",
    "group": "rpms",
@@ -407903,6 +408183,16 @@
    "path": "rpms/f39/chatgpt-media/soundtouch-2.3.1-5.fc39.x86_64.rpm",
    "bytes": 96014,
    "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/f39/chatgpt-media/soundtouch-2.3.1-5.fc39.x86_64.rpm"
+  },
+  {
+   "kind": "file",
+   "name": "sox-14.4.2.0-37.fc39.x86_64.rpm",
+   "version": "",
+   "group": "rpms",
+   "repo": "public-toolbox-6",
+   "path": "rpms/f39/chatgpt-media/sox-14.4.2.0-37.fc39.x86_64.rpm",
+   "bytes": 436328,
+   "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/rpms/f39/chatgpt-media/sox-14.4.2.0-37.fc39.x86_64.rpm"
   },
   {
    "kind": "file",
@@ -417901,7 +418191,7 @@
    "group": "tools",
    "repo": "public-toolbox-6",
    "path": "tools/unpack_rpms.py",
-   "bytes": 20843,
+   "bytes": 22477,
    "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/tools/unpack_rpms.py"
   },
   {
@@ -417961,7 +418251,7 @@
    "group": "",
    "repo": "public-toolbox-6",
    "path": "tree.txt",
-   "bytes": 322426,
+   "bytes": 322143,
    "url": "https://raw.githubusercontent.com/silicon-valley-mafia/public-toolbox-6/main/tree.txt"
   }
  ]
